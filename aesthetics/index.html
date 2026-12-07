@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,10 +13,7 @@
   <link rel="stylesheet" href="zhi-ke-yan-chuan.css">
 </head>
 
-<!-- The English text is not written yet: the page opens in 中文 and the
-     language toggle is hidden. To restore it, remove the `hidden` attribute
-     on .lang-toggle and re-enable the localStorage block in the script. -->
-<body class="mortality-page" data-lang="zh">
+<body class="mortality-page" data-lang="en">
 
 <!-- ─── Topbar ─────────────────────────────────────────────────── -->
 <header class="topbar">
@@ -29,9 +26,9 @@
         <span data-lang-content="zh">只可言传</span>
       </span>
     </div>
-    <div class="lang-toggle" role="tablist" aria-label="Language" hidden>
-      <button type="button" data-lang-set="en">EN</button>
-      <button type="button" data-lang-set="zh" class="active">中文</button>
+    <div class="lang-toggle" role="tablist" aria-label="Language">
+      <button type="button" data-lang-set="en" class="active">EN</button>
+      <button type="button" data-lang-set="zh">中文</button>
     </div>
   </div>
 </header>
@@ -106,6 +103,11 @@
       </p>
 
       <blockquote class="epigraph">
+        <span data-lang-content="en">
+          <span class="orig-de" lang="de">Was sich überhaupt sagen läßt, läßt sich klar sagen; und wovon man nicht reden kann, darüber muß man schweigen.</span>
+          <span class="tr-en">What can be said at all can be said clearly; and whereof one cannot speak thereof one must be silent.</span>
+          <span class="attribution">Ludwig Wittgenstein, preface to the <em>Tractatus Logico-Philosophicus</em> (1921), trans. C. K. Ogden <span class="ref-cite"><a href="#ref-wittgenstein1921">[1]</a></span></span>
+        </span>
         <span data-lang-content="zh">
           <span class="orig-de" lang="de">Was sich überhaupt sagen läßt, läßt sich klar sagen; und wovon man nicht reden kann, darüber muß man schweigen.</span>
           <span class="tr-zh">凡是可以说的，都可以说清楚；而对于不能谈论的东西，就应当保持沉默。</span>
@@ -116,6 +118,24 @@
 
     <!-- ═══ Prologue (untitled) ════════════════════════════════════ -->
 
+    <div class="quote-head" data-lang-content="en">
+      <span class="orig-de" lang="de">Das musikalische Gehör war bei anderen Völkern anscheinend eher feiner entwickelt als heute bei uns; jedenfalls nicht minder fein. Polyphonie verschiedener Art war weithin über die Erde verbreitet, Zusammenwirken einer Mehrheit von Instrumenten und auch das Diskantieren findet sich anderwärts. […] Aber rationale harmonische Musik: – sowohl Kontrapunktik wie Akkordharmonik, – […] unser Orchester mit seinem Streichquartett als Kern und der Organisation des Ensembles der Bläser, der Generalbaß, unsre Notenschrift (die erst das Komponieren und Üben moderner Tonwerke, also ihre ganze Dauerexistenz überhaupt, ermöglicht), unsre Sonaten, Symphonien, Opern, […] dies alles gab es nur im Okzident.</span>
+      <span class="tr-en">The musical ear of other peoples appears to have been more finely developed than ours is today, and certainly no less so. Polyphony of various kinds was widely spread over the earth, and the playing together of several instruments, as well as the singing of parts, is found elsewhere. […] But rational harmonic music, both counterpoint and chordal harmony, […] our orchestra with the string quartet as its core and the organization of the wind ensemble, the thorough bass, our notation (which alone makes possible the composing and rehearsing of modern works, and thus their whole continued existence), our sonatas, symphonies, and operas, […] all this existed only in the Occident.</span>
+      <span class="src">Max Weber, "Vorbemerkung," <em>Gesammelte Aufsätze zur Religionssoziologie</em> (1920) <span class="ref-cite"><a href="#ref-weber1920">[2]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p><em>Zhi ke yi hui, bu ke yan chuan</em> (只可意会，不可言传), "it can only be grasped by intuition and cannot be conveyed in words," is perhaps the phrase most often invoked when art is discussed in Chinese. A painting is said to possess spirit-resonance, a melody a lingering flavor, a garden a realm of meaning, and at the decisive point the discussion closes with these eight characters, as though a quality became more exalted the less it could be stated. The phrase descends from the <em>Zhuangzi</em> <span class="ref-cite"><a href="#ref-zhuangzi">[15]</a></span>, in which the wheelwright Bian tells Duke Huan of Qi that the right stroke of the chisel is felt in the hand and answered in the mind, that the mouth cannot put it into words, and that he has been unable to pass it on even to his own son; the ancients have died together with whatever they could not transmit, and what remains in books is their dregs. The position examined here is the opposite one. However much in an art may be open to intuition, only what can be said in so many words can count in aesthetic judgment, because only what is stated can be taught, disputed, and accumulated from one generation to the next, whereas what is merely intuited cannot be tested and therefore gives no one a claim on the assent of others.</p>
+
+      <p>This position is the <span class="term">rationalist aesthetic</span>, and its consolidation can be dated with some precision to eighteenth- and nineteenth-century Europe. In 1722 Jean-Philippe Rameau published a treatise whose very title announced that harmony was to be reduced to its natural principles <span class="ref-cite"><a href="#ref-rameau1722">[4]</a></span>, and music was thereafter treated as a body of knowledge open to deduction. In 1750 Alexander Baumgarten gave the discipline of aesthetics its name <span class="ref-cite"><a href="#ref-baumgarten1750">[5]</a></span> and brought sensible cognition itself within the scope of rational inquiry. In 1854 Eduard Hanslick located the beauty of music in its tonal forms alone <span class="ref-cite"><a href="#ref-hanslick1854">[6]</a></span>. Over the same period conservatories, public concerts, and music publishing took shape, and it came to be taken for granted that an art should possess written rules, should be teachable in schools, and should be answerable to public criticism.</p>
+
+      <p>The process was seen most clearly by Max Weber <span class="ref-cite"><a href="#ref-weber1920">[2]</a></span>. In the preface that he wrote late in life for his collected essays on the sociology of religion, music stands beside science, law, and bureaucracy as an instance of a single question, namely why certain cultural phenomena entered a line of development of universal significance and validity (<span class="lat" lang="de">von universeller Bedeutung und Gültigkeit</span>). The passage on music opens, notably, with a concession. Other peoples may have had a finer ear, and part-singing and ensemble playing are not peculiar to Europe; only then comes the "but" (<span class="lat" lang="de">Aber</span>), and nothing in the list that follows it concerns the gift of hearing. Rules of harmony, the constitution of the orchestra, a system of notation, and genres such as the sonata and the symphony are without exception procedures that can be set down on paper and handed from one person to another.</p>
+
+      <p>Weber's term for the process is <span class="term">rationalization</span> (<span class="lat" lang="de">Rationalisierung</span>) <span class="ref-cite"><a href="#ref-weber1921">[3]</a></span>, by which sound is converted step by step into something that can be written, calculated, and derived. Notation makes composition in several parts possible; composition in parts gives rise to harmony; harmony requires a unified temperament; and temperament in turn fixes the construction of instruments and the constitution of ensembles. Each link in the chain ends as knowledge that can be detached from particular persons and so transmitted, examined, and added to. Once a craft has reached this stage it depends neither on the oral instruction of a particular master nor on immersion in a particular locality: anyone, anywhere, who is prepared to make the necessary effort can acquire it, and what has been acquired can be judged by public standards. The measure that the wheelwright could not pass on to his son is here written, rule by rule, into the textbook.</p>
+
+      <p>Weber assigns all of this to the West, and the refrain "only in the Occident" (<span class="lat" lang="de">nur im Okzident</span>) is the most contestable element of his thesis; taken as a claim about art in general, it does not hold. The rationalist aesthetic is not a European specialty. More than a thousand years before Rameau, classical Chinese poetry was already an art with authors, fixed texts, written prosodic rules, and a tradition handed on from generation to generation. Nor is the aesthetic of the unsayable peculiarly Chinese: French writers of the seventeenth century were equally fond of locating beauty in a <span class="lat" lang="fr">je ne sais quoi</span>. The dividing line therefore does not run between East and West. It passes through the interior of each civilization, with the arts that are willing to state what is essential to them on one side and the arts that leave the essential to intuition on the other. In China, literati painting and <em>minyue</em> (民乐), the traditional instrumental music, stand on the latter side.</p>
+    </div>
+
     <div class="quote-head" data-lang-content="zh">
       <span class="orig-de" lang="de">Das musikalische Gehör war bei anderen Völkern anscheinend eher feiner entwickelt als heute bei uns; jedenfalls nicht minder fein. Polyphonie verschiedener Art war weithin über die Erde verbreitet, Zusammenwirken einer Mehrheit von Instrumenten und auch das Diskantieren findet sich anderwärts. […] Aber rationale harmonische Musik: – sowohl Kontrapunktik wie Akkordharmonik, – […] unser Orchester mit seinem Streichquartett als Kern und der Organisation des Ensembles der Bläser, der Generalbaß, unsre Notenschrift (die erst das Komponieren und Üben moderner Tonwerke, also ihre ganze Dauerexistenz überhaupt, ermöglicht), unsre Sonaten, Symphonien, Opern, […] dies alles gab es nur im Okzident.</span>
       <span class="tr-zh">别的民族的音乐听觉，看来比我们今天的发达得更为精细，至少绝不逊色。各种各样的复调曾广布于世界各地，多件乐器的合奏以及分声部的歌唱在别处也能见到。……然而理性的和声音乐，无论对位还是和弦和声，……我们的管弦乐队，连同它以弦乐四重奏为核心、对管乐合奏加以组织的编制，通奏低音，我们的记谱法（唯有它才使现代音乐作品的创作与排练、亦即其全部的持久存在成为可能），我们的奏鸣曲、交响曲和歌剧，……这一切唯独存在于西方。</span>
@@ -123,15 +143,15 @@
     </div>
 
     <div data-lang-content="zh">
-      <p>「只可意会，不可言传」大概是中国人谈论艺术时最爱用的一句话，说一幅画有气韵，说一支曲子有韵味，说一处园林有意境，到了紧要的地方，往往便以这八个字作结，仿佛一样东西越是说不出来，便越是高妙。这句话的源头在《庄子》<span class="ref-cite"><a href="#ref-zhuangzi">[15]</a></span>：做车轮的轮扁对齐桓公说，下斧的分寸得之于手而应于心，口里说不出来，自己的儿子也教不会，古人连同他们那些传不下来的本事早已一同死去，留在书上的不过是糟粕。这里要论的是与此相反的一种立场：一门艺术里可以意会的东西或许很多，然而在审美的判断当中能够算数的，只有可以言传的那一部分，因为唯有说得出来的东西才可以传授，可以争辩，可以一代一代地累积，而只可意会的东西既然无从检验，便谁也没有资格拿它去要求别人的赞同。</p>
+      <p>「只可意会，不可言传」是中国人谈论艺术时援引最多的一句话，说一幅画有气韵，说一支曲子有韵味，说一处园林有意境，到了紧要的地方，往往便以这八个字作结，仿佛一样东西越是说不出来，便越是高妙。这句话的源头在《庄子》<span class="ref-cite"><a href="#ref-zhuangzi">[15]</a></span>：斫轮的轮扁对齐桓公说，下斧的分寸得之于手而应于心，口不能言，也无法传给自己的儿子，古人连同他们那些无法传授的本领早已一同死去，留在书上的不过是糟粕。这里要论的是与此相反的一种立场：一门艺术里可以意会的东西或许很多，然而在审美的判断当中能够算数的，只有可以言传的那一部分，因为唯有说得出来的东西才可以传授，可以争辩，可以一代一代地累积，而只可意会的东西既然无从检验，任何人便都无权据此要求他人的赞同。</p>
 
-      <p>这种立场有一个现成的名字，叫作<span class="term">理性主义的审美</span>，它的成形可以相当确切地系于十八、十九世纪的欧洲。1722 年，拉莫（Jean-Philippe Rameau）出版《和声学》<span class="ref-cite"><a href="#ref-rameau1722">[4]</a></span>，书名本身便宣布要把和声还原为它的自然原理，音乐自此被当作一门可以推演的学问；1750 年，鲍姆嘉通（Alexander Baumgarten）以《美学》<span class="ref-cite"><a href="#ref-baumgarten1750">[5]</a></span>一书为这门学科命名，把感性的认识也纳入了理性考察的范围；1854 年，汉斯立克断言音乐的美只在乐音的形式之中<span class="ref-cite"><a href="#ref-hanslick1854">[6]</a></span>。同一时期，音乐学院、公共音乐会和乐谱出版业相继成形，一种艺术应当有成文的法度、应当可以在学校里教授、应当经得起公开的评论，渐渐成了不言而喻的事情。</p>
+      <p>这种立场便是<span class="term">理性主义的审美</span>，它的成形可以相当确切地系于十八、十九世纪的欧洲。1722 年，拉莫（Jean-Philippe Rameau）出版《和声学》<span class="ref-cite"><a href="#ref-rameau1722">[4]</a></span>，书名本身便宣布要把和声还原为它的自然原理，音乐自此被当作一门可以推演的学问；1750 年，鲍姆嘉通（Alexander Baumgarten）以《美学》<span class="ref-cite"><a href="#ref-baumgarten1750">[5]</a></span>一书为这门学科命名，把感性的认识也纳入了理性考察的范围；1854 年，汉斯立克断言音乐的美只在乐音的形式之中<span class="ref-cite"><a href="#ref-hanslick1854">[6]</a></span>。同一时期，音乐学院、公共音乐会和乐谱出版业相继成形，一种艺术应当有成文的法度、应当可以在学校里教授、应当经得起公开的评论，渐渐成了不言而喻的事情。</p>
 
       <p>对这一过程看得最为透彻的是马克斯·韦伯<span class="ref-cite"><a href="#ref-weber1920">[2]</a></span>。他晚年为《宗教社会学论文集》撰写前言，将音乐与科学、法律和官僚制并举，所追问的始终是同一件事，即何以某些文化现象走上了一条具有普遍意义与效力（<span class="lat" lang="de">von universeller Bedeutung und Gültigkeit</span>）的发展道路。耐人寻味的是，论及音乐的那一段文字是从让步写起的：他先承认别的民族的听觉或许更为敏锐，也承认多声部的歌唱与多件乐器的合奏并非欧洲所独有，而后才落下那个「然而」（<span class="lat" lang="de">Aber</span>），而「然而」之后所列举的和声法则、乐队编制、记谱方法以及奏鸣曲与交响曲这样的体裁，竟没有一样关乎听觉的天赋，它们无一例外都是可以落在纸面上、由一个人传授给另一个人的做法。</p>
 
-      <p>马克斯·韦伯将这一过程称作<span class="term">理性化</span>（<span class="lat" lang="de">Rationalisierung</span>）<span class="ref-cite"><a href="#ref-weber1921">[3]</a></span>，意指声音被逐步改造为可以书写、可以计算、可以推演的对象：记谱法使多声部的写作成为可能，多声部的写作催生了和声，和声要求律制的统一，统一的律制又反过来规定了乐器的形制与乐队的编制，而这根链条上的每一环，最终都凝结为可以脱离具体的人而被传授、检验和累积的知识。一门技艺一旦走到这一步，便既不必仰赖某位师傅的口传心授，也不必仰赖某一方水土的耳濡目染，任何地方的任何人只要肯付出相应的功夫都可以习得，习得之后的高下亦有公开的标准可供评判。轮扁教不会儿子的那一点分寸，在这里被一寸一寸地写进了教科书。</p>
+      <p>马克斯·韦伯将这一过程称作<span class="term">理性化</span>（<span class="lat" lang="de">Rationalisierung</span>）<span class="ref-cite"><a href="#ref-weber1921">[3]</a></span>，意指声音被逐步改造为可以书写、可以计算、可以推演的对象：记谱法使多声部的写作成为可能，多声部的写作催生了和声，和声要求律制的统一，统一的律制又反过来规定了乐器的形制与乐队的编制，而这根链条上的每一环，最终都凝结为可以脱离具体的人而被传授、检验和累积的知识。一门技艺一旦走到这一步，便既不必仰赖某位师傅的口传心授，也不必仰赖某一方水土的耳濡目染，任何地方的任何人只要肯付出相应的功夫都可以习得，习得之后的高下亦有公开的标准可供评判。轮扁无法传给儿子的那一点分寸，在这里被逐条写进了教科书。</p>
 
-      <p>马克斯·韦伯把这一切归于西方，「唯独在西方」（<span class="lat" lang="de">nur im Okzident</span>）一语在他的前言里反复出现，这是他的论题最容易招致非议的地方，若把它当作关于一切艺术的论断，也确实站不住。理性主义的审美并非欧洲的特产：中国的古典诗词早在拉莫之前一千多年，便已是一门有作者、有文本、有成文的格律并且代代相承的艺术；而「只可意会」的审美也并非中国所独有，十七世纪的法国人谈论美的时候，同样喜欢说其中有一点「我说不上来的什么」（<span class="lat" lang="fr">je ne sais quoi</span>）。分界线因此并不在东方与西方之间，它从每一个文明的内部穿过，一边是肯把要害之处说清楚的艺术，另一边是把要害之处留给意会的艺术。在中国，站在后一边的是文人画与民乐。</p>
+      <p>马克斯·韦伯把这一切归于西方，「唯独在西方」（<span class="lat" lang="de">nur im Okzident</span>）一语在他的前言里反复出现，这是他的论题最容易招致非议的地方，若把它当作关于一切艺术的论断，也确实难以成立。理性主义的审美并非欧洲的特产：中国的古典诗词早在拉莫之前一千多年，便已是一门有作者、有文本、有成文的格律并且代代相承的艺术；而「只可意会」的审美也并非中国所独有，十七世纪的法国人谈论美的时候，同样惯于称其中有某种「不可名状之物」（<span class="lat" lang="fr">je ne sais quoi</span>）。分界线因此并不在东方与西方之间，它从每一个文明的内部穿过，一边是愿意把要害之处言明的艺术，另一边是把要害之处留给意会的艺术。在中国，站在后一边的是文人画与民乐。</p>
     </div>
 
     <!-- ═══ §I 乐音运动的形式 · Tönend bewegte Formen ═════════════ -->
@@ -139,6 +159,41 @@
       <span data-lang-content="en">Tonally Moving Forms · Tönend bewegte Formen</span>
       <span data-lang-content="zh">乐音运动的形式 · Tönend bewegte Formen</span>
     </h2>
+
+    <div class="quote-head" data-lang-content="en">
+      <span class="orig-de" lang="de">Tönend bewegte Formen sind einzig und allein Inhalt und Gegenstand der Musik.</span>
+      <span class="tr-en">Tonally moving forms are the sole and exclusive content and object of music.</span>
+      <span class="src">Eduard Hanslick, <em>Vom Musikalisch-Schönen</em> (1854) <span class="ref-cite"><a href="#ref-hanslick1854">[6]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>The edge of the sentence lies in the words <span class="lat" lang="de">einzig und allein</span>. What it excludes is the aesthetics of feeling (<span class="lat" lang="de">Gefühlsästhetik</span>) that prevailed in the German-speaking world around 1854, the view that the content of music consists in the emotions it expresses or arouses. Hanslick does not deny that music moves its listeners; he denies that the emotions so moved can serve as the ground of its beauty. A musical idea brought fully to appearance is, on his account, an end in itself (<span class="lat" lang="de">Selbstzweck</span>) and not a means for the representation of feelings and thoughts. To show how form without given content can nevertheless be beautiful, he borrows the arabesque (<span class="lat" lang="de">Arabeske</span>) from the decorative arts and asks the reader to imagine it not fixed upon a wall but <span class="lat" lang="de">in fortwährender Selbstbildung</span>, continuously forming itself before the eye, its heavier and finer lines pursuing, answering, and balancing one another in ways that are symmetrical and yet unforeseen. The beauty of music is a beauty of form of this kind, unfolding in time.</p>
+
+      <p>Later writers summarized this claim as the autonomy of music, and autonomy is not a slogan that can simply be proclaimed. A music whose whole content is its own form must first possess forms that are sufficiently complex, sufficiently stable, and able to bear repeated scrutiny. The structure of a four-voice fugue or of a movement in sonata form can be planned by its author, grasped by its listeners, and studied by posterity only because sound has already been made into an object that can be written and derived. Hanslick's aesthetics and Weber's sociology thus describe two sides of one matter: the former states where the beauty of such music lies, and the latter states what made that beauty possible. What the rationalist aesthetic requires of an art can accordingly be resolved into four tests.</p>
+    </div>
+
+    <div class="criterion" data-lang-content="en">
+      <span class="crit-label">Author and text</span>
+      <p>Whether the works of an art proceed from authors who can be identified, and whether each exists as a text that does not vary with its performer. Only on this condition is there such a thing as Beethoven's Fifth Symphony, which belongs neither to a particular performance nor to a particular player; only then do interpretation, comparison, and criticism have a common object. What German calls fidelity to the work (<span class="lat" lang="de">Werktreue</span>) presupposes the existence of such a text.</p>
+    </div>
+    <div class="criterion" data-lang-content="en">
+      <span class="crit-label">Written rules</span>
+      <p>Whether the rules of the craft have been committed to writing. Once harmony, counterpoint, form, and orchestration have been set down in books, the rules can be taught and examined apart from any line of masters, and they can also be broken deliberately, since only a rule that has been written down allows an oversight to be told apart from an innovation.</p>
+    </div>
+    <div class="criterion" data-lang-content="en">
+      <span class="crit-label">Cumulative craft</span>
+      <p>Whether those who come later can stand on the shoulders of their predecessors. In 1725 Johann Joseph Fux set out the counterpoint of Palestrina as a course of study in <em>Gradus ad Parnassum</em> <span class="ref-cite"><a href="#ref-fux1725">[7]</a></span>, and Haydn, Mozart, and Beethoven all learned from it. The craft of one age thus passes intact, through scores and textbooks, into the hands of the next, and each generation begins where the previous one stopped.</p>
+    </div>
+    <div class="criterion" data-lang-content="en">
+      <span class="crit-label">Autonomous listening</span>
+      <p>Whether the art has detached itself from ritual, labor, banquet, and theater and become an object intended solely for listening or reading. The public concert became an institution in eighteenth-century Europe, and by the nineteenth century an audience that had paid for admission and sat in silence was the norm. Only at that point was music released from the obligation to justify itself by any use other than its own.</p>
+    </div>
+
+    <div data-lang-content="en">
+      <p>Taken together, the four tests ask a single question: whether what is essential to an art can be stated, learned, and argued. Author and text establish what exactly is under discussion; written rules allow the craft to be transmitted apart from personal instruction; accumulation spares each generation the labor of beginning again; and autonomous listening gives judgment an object undisturbed by other purposes. None of the four mentions Europe. They inquire into procedure, not descent. The merits of an art that satisfies them are open to anyone willing to make the effort; the merits of an art that does not, however much it is cherished at home, remain confined to the reach of oral instruction, where outsiders can neither acquire them nor assess them.</p>
+
+      <p>The most common objection is that the West has a great deal of music that is not autonomous. Opera depends on its libretto, church music serves the liturgy, and program music from Vivaldi's <em>Four Seasons</em> to the tone poems of Richard Strauss depicts things outside music; Hanslick's own book was written when the advocates of the "music of the future" (<span class="lat" lang="de">Zukunftsmusik</span>) were at their loudest. The four tests, however, measure the institutions and the prevailing practice of a tradition, not each of its works, and these apparently heteronomous works satisfy the first three without exception. The <em>Four Seasons</em> are four rigorously constructed concertos that stand without their sonnets, and the subtitle of Strauss's <em>Till Eulenspiegel</em> specifies <span class="lat" lang="de">in Rondeauform</span>, so that even the portrait of a prankster rests on a form independent of its story. Nor did the tests have to wait for the eighteenth century to be met. More than twelve hundred years before Rameau's treatise, one art already satisfied every one of them.</p>
+    </div>
 
     <div class="quote-head" data-lang-content="zh">
       <span class="orig-de" lang="de">Tönend bewegte Formen sind einzig und allein Inhalt und Gegenstand der Musik.</span>
@@ -158,7 +213,7 @@
     </div>
     <div class="criterion" data-lang-content="zh">
       <span class="crit-label">成文的法度</span>
-      <p>技艺的规则是否已经形诸文字。和声学、对位法、曲式学与配器法一旦写成了书，规则便可以脱离师承而被教授和检验，也才谈得上被人有意识地突破，因为只有白纸黑字的规矩，才分得清什么是无心之失，什么是有意的创新。</p>
+      <p>技艺的规则是否已经形诸文字。和声学、对位法、曲式学与配器法一旦写成了书，规则便可以脱离师承而被教授和检验，也才谈得上被人有意识地突破，因为唯有成文的规矩，方能区分无心之失与有意的创新。</p>
     </div>
     <div class="criterion" data-lang-content="zh">
       <span class="crit-label">可累积的技艺</span>
@@ -170,9 +225,9 @@
     </div>
 
     <div data-lang-content="zh">
-      <p>这四项检验合起来，问的其实只是一件事：一门艺术的要害之处，是不是说得出来、学得会、辩得明的。作者与定本使人知道所谈论的究竟是哪一样东西，成文的法度使技艺可以脱离师承而传授，技艺的累积使后人不必从头摸索，自律的聆听则使评判有了一个不受旁的用途干扰的对象。它们当中没有一项提到欧洲，所过问的是做法而非血统，一门艺术通过了它们，它的好处便可以为任何肯下功夫的人所领会；通不过它们，则无论它在本乡本土如何受人珍爱，它的好处也只能留在口传心授所及的范围之内，外人既无从习得，也无从评判。</p>
+      <p>这四项检验归结起来，所问的只是一件事：一门艺术的要害之处，是否可以言说、可以习得、可以论辩。作者与定本使人知道所谈论的究竟是哪一样东西，成文的法度使技艺可以脱离师承而传授，技艺的累积使后人不必从头摸索，自律的聆听则使评判有了一个不受旁的用途干扰的对象。它们当中没有一项提到欧洲，所过问的是做法而非血统，一门艺术通过了它们，它的好处便可以为任何肯下功夫的人所领会；通不过它们，则无论它在本乡本土如何受人珍爱，它的好处也只能留在口传心授所及的范围之内，外人既无从习得，也无从评判。</p>
 
-      <p>最容易想到的反驳是，西方自己便有大量并不自律的音乐：歌剧离不开脚本，教堂音乐服务于礼拜，标题音乐从维瓦尔第的《四季》到理查·施特劳斯的交响诗，无不在描绘音乐以外的东西，而汉斯立克这本书，本身就是在「未来音乐」（<span class="lat" lang="de">Zukunftsmusik</span>）的鼓吹者声势最盛的时候写成的。然而四项检验所衡量的是一个传统的制度与主流，而非其中的每一件作品，况且这些看似他律的作品，在前三项上无一例外都是合格的。《四季》是四部结构严整的协奏曲，抽去所附的十四行诗依然成立；施特劳斯为《蒂尔·艾伦施皮格尔的恶作剧》所加的副题里写明了「<span class="lat" lang="de">in Rondeauform</span>」，亦即回旋曲式，可见即便是在描绘一个捣蛋鬼的时候，支撑全曲的仍然是一个不依赖于故事的形式。这四项检验也并不要等到十八世纪才有人做到，在拉莫写下《和声学》之前一千二百多年，已经有一门艺术在每一项上都交出了答卷。</p>
+      <p>最常见的反驳是，西方自己便有大量并不自律的音乐：歌剧离不开脚本，教堂音乐服务于礼拜，标题音乐从维瓦尔第的《四季》到理查·施特劳斯的交响诗，无不在描绘音乐以外的东西，而汉斯立克这本书，本身就是在「未来音乐」（<span class="lat" lang="de">Zukunftsmusik</span>）的鼓吹者声势最盛的时候写成的。然而四项检验所衡量的是一个传统的制度与主流，而非其中的每一件作品，况且这些看似他律的作品，在前三项上无一例外都是合格的。《四季》是四部结构严整的协奏曲，抽去所附的十四行诗依然成立；施特劳斯为《蒂尔·艾伦施皮格尔的恶作剧》所加的副题里写明了「<span class="lat" lang="de">in Rondeauform</span>」，亦即回旋曲式，可见即便是在描绘一个恶作剧者的时候，支撑全曲的仍然是一个不依赖于故事的形式。这四项检验也并不要等到十八世纪才有人做到，在拉莫写下《和声学》之前一千二百多年，已经有一门艺术在每一项上都合乎要求。</p>
     </div>
 
     <!-- ═══ §II 晚节渐于诗律细 ═════════════════════════════════════ -->
@@ -180,6 +235,30 @@
       <span data-lang-content="en">Growing Finer in the Laws of Verse</span>
       <span data-lang-content="zh">晚节渐于诗律细 · Growing Finer in the Laws of Verse</span>
     </h2>
+
+    <div class="quote-head" data-lang-content="en">
+      Last night the thunder was loud along the river shore;<br>
+      rain colors the spring city and stirs a faint chill.<br>
+      Orioles sit side by side, fretful at the wet;<br>
+      white egrets fly in flocks, all too eager to be dry.<br>
+      <span class="volta">In my late years I have grown ever finer in the laws of verse;</span><br>
+      at whose house may I return again and again to a generous cup?<br>
+      You alone are fond of a guest both pure and wild,<br>
+      and after a hundred visits your welcome has not worn thin.
+      <span class="src">Du Fu, "Dispelling Gloom: Playfully Presented to Lu the Nineteenth" (c. 767), paraphrased <span class="ref-cite"><a href="#ref-dufu">[8]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>The poem dates from Du Fu's last years at Kuizhou, and its title, which speaks of dispelling gloom and of a playful presentation, marks it as an occasional piece written to amuse a friend. The seven characters of the fifth line nevertheless reward close reading. "Laws of verse" (<em>shilü</em> 诗律) concedes at the outset that the writing of poetry is governed by rules; "finer" implies that the rules admit of degrees of precision that can be pursued and compared; "grown" implies that the pursuit is cumulative; and "late years" indicates that the speaker is an identifiable author looking back over a lifetime of work. The couplet is itself an exact antithesis, "laws of verse" set against "wine cup" and "fine" against "generous," so that the claim is demonstrated by the form of the sentence that makes it. A poet near the end of his life prides himself not on abundance of talent or breadth of experience but on an ever more exact command of prosody, which amounts to a declaration that poetry is for him first of all a craft capable of continual refinement. One further point deserves notice. The character <em>lü</em> 律 is the same that denotes the pitch standards of music, yet musical <em>lü</em> in China was calculated by scholars who did not play and had no dealings with performance, whereas the <em>lü</em> of verse remained from first to last in the hands of those who wrote.</p>
+
+      <p>Measured against the four tests, classical Chinese poetry fails none. Every poem is attached to an identifiable author, and successive ages have collected, collated, dated, and annotated the texts; the commentators on Du Fu alone are traditionally numbered at a thousand. Its rules are written: in the Yongming era of the Southern Qi, Shen Yue and his circle formulated the four tones and the eight defects, regulated verse reached its settled form in the early Tang, the requirements of tonal pattern, parallelism, and rhyme were each made explicit, and rhyme dictionaries from Lu Fayan's <em>Qieyun</em> onward fixed the standard. These rules were not only teachable; under the Tang and again under the Qing they were examined in the civil service. Its craft is cumulative, each form growing out of the one before it, from the <em>Book of Songs</em> and the <em>Chu ci</em> through <em>yuefu</em> and pentasyllabic verse to regulated verse, the <em>ci</em>, and the <em>qu</em>. Du Fu described himself as taking every master for his teacher, and Huang Tingjian praised him for using "not a single word without a source" <span class="ref-cite"><a href="#ref-huangtingjian">[9]</a></span>; the conscious dependence of later writers on earlier ones is the tradition's own account of itself. It is, finally, autonomous. A poem is written to be read, savored, and judged, and Liu Xie's <em>Wenxin diaolong</em> and Zhong Rong's <em>Shipin</em> were systematic works of criticism by the early sixth century <span class="ref-cite"><a href="#ref-liuxie">[11]</a><a href="#ref-zhongrong">[12]</a></span>.</p>
+
+      <p>The case of the <em>ci</em> is the most instructive. Under the Tang and the Song the <em>ci</em> was a song lyric, written to fit an existing melody, and the tune title under which each lyric stands was originally the title of that melody. A thousand years later the words have come down complete, together with their line divisions, tonal patterns, and rhyme schemes, from which later scholars compiled manuals of <em>ci</em> prosody; the melodies have almost entirely vanished, and <em>Shuidiao getou</em> and <em>Niannu jiao</em> are now the titles of tunes that no one can sing. The principal exception is Jiang Kui's <em>Songs of the Whitestone Daoist</em> <span class="ref-cite"><a href="#ref-jiangkui">[10]</a></span>, in which seventeen lyrics carry Song notation beside the characters, and these melodies survive precisely because Jiang Kui, a poet who was also versed in music, wrote them into his own collection. Of a single work, the half entrusted to writing became canonical and the half entrusted to sound was lost; what survived of the sound did so by attaching itself to the written word.</p>
+
+      <p>The difference has nothing to do with national character. It follows from the direction in which talent was applied. Those who wrote poetry and those who calculated pitch were the same class of scholars, and they invested their whole concern for form in the written word, leaving the practice of music to performers who were illiterate and barred from the examinations. Within one civilization, therefore, one art traveled the entire road from author and text to rule and criticism, while another remained a craft passed from master to apprentice. The rationalist aesthetic is accordingly no European prerogative. It appears wherever talent is devoted to rules, and Chinese scholars achieved this in poetry long before Europeans achieved it in music.</p>
+
+      <p>Classical poetry is also the birthplace of the doctrine of <em>yijing</em> (意境), the "realm of meaning." Yan Yu spoke of wondrous enlightenment and of poems whose "words come to an end while the meaning does not" <span class="ref-cite"><a href="#ref-yanyu">[13]</a></span>; Wang Guowei spoke of <em>jingjie</em> <span class="ref-cite"><a href="#ref-renjiancihua">[14]</a></span>; and both notions were later borrowed to describe painting and music, as though poetry were itself the paradigm of what can only be intuited. The realm of meaning in poetry, however, is built on what can be stated. Why a given word in a regulated poem is well chosen, whether for its tonal placement, its parallelism, or its allusion, is something that the traditional remarks on poetry can point out line by line, and disagreements can be argued by appeal to prosody and precedent. The resonance that each reader finds beyond the words arises only after all this has been accounted for. It is a gift of the rules and not a substitute for them. The separation of the realm of meaning from the rules, and the elevation of the former into the whole of art, took place in two other arts.</p>
+    </div>
 
     <div class="quote-head" data-lang-content="zh">
       江浦雷声喧昨夜，春城雨色动微寒。<br>
@@ -190,15 +269,15 @@
     </div>
 
     <div data-lang-content="zh">
-      <p>这首诗写于杜甫暮年寓居夔州之时，题目里的「遣闷」与「戏呈」说明它不过是写给朋友解闷的即兴之作，然而第五句的七个字，几乎每一个都值得停下来看。「诗律」二字先已承认作诗是有法度可循的事情，「细」字说明这法度有精粗之分，可以讲求，可以较量，「渐」字说明讲求的功夫是日积月累而成，而「晚节」二字则表明，说这话的是一位回望自己毕生写作的、有名有姓的作者。这一联自身便是工整的对仗，「诗律」对「酒杯」，「细」对「宽」，所说的道理当场由句子的形式作了演示。一个诗人到了生命的末段，引以自许的不是才情的充沛或阅历的深广，而是对于格律的拿捏愈见精微，这等于明白无误地宣布，诗在他那里首先是一门可以不断精进的技艺。还有一层意思不应放过：杜甫用的这个「律」字，与律吕之「律」本是同一个字，然而中国的乐律历来是由不操乐器的人推算出来、又同演奏不相往来的学问，诗律却自始至终掌握在写诗的人自己手里。</p>
+      <p>这首诗写于杜甫暮年寓居夔州之时，题目里的「遣闷」与「戏呈」说明它不过是写给朋友解闷的即兴之作，然而第五句的七个字，几乎每一个都值得细读。「诗律」二字先已承认作诗是有法度可循的事情，「细」字说明这法度有精粗之分，可以讲求，可以较量，「渐」字说明讲求的功夫是日积月累而成，而「晚节」二字则表明，说这话的是一位回望自己毕生写作的、有名有姓的作者。这一联自身便是工整的对仗，「诗律」对「酒杯」，「细」对「宽」，所说的道理当场由句子的形式作了演示。一个诗人到了生命的末段，引以自许的不是才情的充沛或阅历的深广，而是对于格律的拿捏愈见精微，这等于明白无误地宣布，诗在他那里首先是一门可以不断精进的技艺。还有一层意思不应放过：杜甫用的这个「律」字，与律吕之「律」本是同一个字，然而中国的乐律历来是由不操乐器的人推算出来、又同演奏不相往来的学问，诗律却自始至终掌握在写诗的人自己手里。</p>
 
-      <p>拿上一节的四项检验来衡量，古典诗词没有一项落空。它的每一首作品都系于一位可以指名的作者，历代为之编集、校勘、系年、作注，单是注杜诗的便号称千家，文本之固定与考订之精审，足以同任何一种经典相比。它的法度是写成文字的，南朝齐永明年间沈约等人倡言四声八病，声律之学由此发端，至初唐而律诗定型，平仄、对仗与押韵各有明文，陆法言的《切韵》以下又有历代韵书为之立下标准，这些规矩不但可以传授，而且在唐代和清代都曾是科举考试的内容。它的技艺是累积的，从《诗经》、楚辞、乐府、五言到近体，再到词与曲，每一种体式都从前一种里生长出来，杜甫自述「转益多师是汝师」，黄庭坚称道他「无一字无来处」<span class="ref-cite"><a href="#ref-huangtingjian">[9]</a></span>，后来者自觉地站在前人的肩上，本身就是这个传统对自己的理解。它又是自律的，一首诗写出来是供人阅读、吟味和品评的，刘勰的《文心雕龙》与钟嵘的《诗品》早在公元六世纪初便已是成体系的批评著作<span class="ref-cite"><a href="#ref-liuxie">[11]</a><a href="#ref-zhongrong">[12]</a></span>。</p>
+      <p>以上一节的四项检验衡量，古典诗词没有一项落空。它的每一首作品都系于一位可以指名的作者，历代为之编集、校勘、系年、作注，单是注杜诗的便号称千家，文本之固定与考订之精审，足以同任何一种经典相比。它的法度是写成文字的，南朝齐永明年间沈约等人倡言四声八病，声律之学由此发端，至初唐而律诗定型，平仄、对仗与押韵各有明文，陆法言的《切韵》以下又有历代韵书为之立下标准，这些规矩不但可以传授，而且在唐代和清代都曾是科举考试的内容。它的技艺是累积的，从《诗经》、楚辞、乐府、五言到近体，再到词与曲，每一种体式都从前一种里生长出来，杜甫自述「转益多师是汝师」，黄庭坚称道他「无一字无来处」<span class="ref-cite"><a href="#ref-huangtingjian">[9]</a></span>，后来者自觉地站在前人的肩上，本身就是这个传统对自己的理解。它又是自律的，一首诗写出来是供人阅读、吟味和品评的，刘勰的《文心雕龙》与钟嵘的《诗品》早在公元六世纪初便已是成体系的批评著作<span class="ref-cite"><a href="#ref-liuxie">[11]</a><a href="#ref-zhongrong">[12]</a></span>。</p>
 
       <p>最能说明问题的是词。词在唐宋原是配乐歌唱的歌词，作者依着现成的曲调填入字句，所谓词牌，本来就是曲调的名字。一千年过去，这些作品的文字连同句读、平仄与用韵的格式完整地流传了下来，后人甚至据此编成了专门的词谱，曲调本身却几乎荡然无存，《水调歌头》与《念奴娇》如今只是两个无人能唱的名字。最重要的例外是姜夔的《白石道人歌曲》<span class="ref-cite"><a href="#ref-jiangkui">[10]</a></span>，其中十七首词的字旁注有宋代的俗字谱，而这些曲调之所以能够留存，恰恰因为姜夔本人既是词人又通音律，亲手把它们写在了自己的词集里。同一件作品，托付给文字的一半成了经典，托付给声音的一半散失殆尽，而声音当中得以幸存的那一点，也是靠着依附于文字才保全下来的。</p>
 
       <p>造成这一分别的并不是什么民族的特性，而是才智的去向。写诗填词的与推算律吕的本是同一批读书人，他们把对于形式的全部讲求都倾注在了文字上面，音乐的实际操持则留给了不识字、也不被允许应举的乐工，于是在同一个文明之内，一门艺术走完了从作者、文本、法度到批评的整条道路，另一门艺术却始终停留在师徒相授的手艺阶段。理性主义的审美因此并不是欧洲人的专利，它在哪里出现，只取决于哪里的人肯把才智用在法度上面，而中国的读书人在诗上做到这一点，比欧洲人在音乐上做到要早得多。</p>
 
-      <p>古典诗词同时又是「意境」一说的老家。严羽讲妙悟，说好诗「言有尽而意无穷」<span class="ref-cite"><a href="#ref-yanyu">[13]</a></span>，王国维讲境界<span class="ref-cite"><a href="#ref-renjiancihua">[14]</a></span>，这些说法后来都被借去形容画和音乐，仿佛诗本身便是只可意会的典范。然而诗的意境是建立在可以言传的东西之上的。一首律诗哪一个字下得好，好在声律、对仗还是用典，历代的诗话可以一句一句地指给人看，意见不合的时候也可以拿出格律和前人的成例来争辩；读者各自领会到的那一层余味，是在这一切都交代清楚之后才生出来的，它是法度的馈赠，而不是法度的替代。把意境同法度拆开，单单留下前者，并且宣布它才是艺术的全部，是另外两门艺术里发生的事情。</p>
+      <p>古典诗词同时又是「意境」之说的发源地。严羽讲妙悟，说好诗「言有尽而意无穷」<span class="ref-cite"><a href="#ref-yanyu">[13]</a></span>，王国维讲境界<span class="ref-cite"><a href="#ref-renjiancihua">[14]</a></span>，这些说法后来都被借去形容画和音乐，仿佛诗本身便是只可意会的典范。然而诗的意境是建立在可以言传的东西之上的。一首律诗中某一字何以精当，其妙在声律、对仗抑或用典，历代诗话皆可逐句指陈，见解相左之时亦可援引格律与前人的成例加以论辩；读者各自领会到的那一层余味，是在这一切都交代清楚之后才生出来的，它是法度的馈赠，而不是法度的替代。把意境同法度拆开，单单留下前者，并且宣布它才是艺术的全部，是另外两门艺术里发生的事情。</p>
     </div>
 
     <!-- ═══ §III 气韵非师 ══════════════════════════════════════════ -->
@@ -207,19 +286,34 @@
       <span data-lang-content="zh">气韵非师 · Beyond Teaching</span>
     </h2>
 
+    <div class="quote-head" data-lang-content="en">
+      The Six Laws are a refined doctrine, unalterable through the ages. Yet the five from "structural method in the use of the brush" downward can be learned, whereas spirit-resonance must come from inborn knowledge: it cannot be had through skill and minuteness, nor reached by the passage of years; <span class="volta">it is grasped in silent accord and spiritual communion, and one does not know how it is so</span>.
+      <span class="src">Guo Ruoxu, "That Spirit-Resonance Cannot Be Taught," <em>Tuhua jianwen zhi</em> (11th century), paraphrased <span class="ref-cite"><a href="#ref-guoruoxu">[17]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>The Six Laws formulated by Xie He in the sixth century <span class="ref-cite"><a href="#ref-xiehe">[16]</a></span> are the charter of Chinese painting theory. Spirit-resonance (<em>qiyun</em> 气韵) and its vitality stand first, followed by brushwork, likeness, coloring, composition, and copying. Five centuries later Guo Ruoxu imposed on the six a hierarchy of lasting influence. The latter five can be learned; spirit-resonance alone cannot. Neither skill and minuteness nor years of practice will reach it; it is inborn, grasped in silent accord, and unknown in its workings even to the painter. The highest value of an art was thereby placed, formally, beyond the reach of teaching and effort. In the same essay Guo adds that a painting without spirit-resonance, whatever ingenuity is spent on it, is mere artisans' work, "called a painting and yet no painting," and he cites in support the wheelwright Bian, who could not pass his craft to his son. The parable of the wheel in the <em>Zhuangzi</em> here becomes the supreme criterion of painting.</p>
+
+      <p>If spirit-resonance cannot be learned, its source becomes a question, and Guo's answer is personal character. The masterpieces of the past, he observes, came for the most part from "worthies of cap and carriage and eminent men of cliff and cave," that is, from officials of distinction and recluses of high repute: "where the character is lofty, the spirit-resonance cannot but be lofty." The standing of a painting thus depends in the end on who painted it, and the criterion shifts from the picture to the status of the painter. Literati painting followed this path. Su Shi held that to judge painting by likeness is the view of a child; Ni Zan described his own work as a few careless strokes made for his own amusement; and Dong Qichang divided painters into a Southern and a Northern school, the literati lineage being the orthodox one that admits of sudden enlightenment and the professional lineage a laborious discipline that "men such as ourselves should not study." The language of evaluation is of a piece with this. Paintings are assigned to the divine, the marvelous, the competent, or the untrammeled class on the word of the connoisseur, and whoever dissents is likely to be told that the painting has not yet been understood.</p>
+
+      <p>Europe in the same centuries took another course. In 1435 Leon Battista Alberti set out perspective as geometry in <em>De pictura</em> <span class="ref-cite"><a href="#ref-alberti1435">[18]</a></span>, after which recession on the picture plane could be constructed and checked with rule and compass. Later painters studied anatomy, light, and color; what an apprentice should learn, and to what standard, was laid down; and Leonardo called painting a science outright. This is not to say that European painting contains nothing that eludes statement. The distance between a master and a merely competent painter is not closed by any textbook there either. The difference is that everything that could be made explicit was made explicit, so that the unstatable remainder of talent rested on a public foundation, whereas the doctrine of spirit-resonance placed the unstatable at the summit and reduced the five things that can be stated to the business of artisans.</p>
+
+      <p>Defenders of literati painting often argue that its indifference to likeness is precisely its distinction: Europe learned to abandon imitation only in the twentieth century, while Chinese painters had arrived there by the Song and the Yuan. The argument conflates two things. When Kandinsky moved toward abstraction he wrote <em lang="de">Über das Geistige in der Kunst</em> and later <em lang="de">Punkt und Linie zu Fläche</em> <span class="ref-cite"><a href="#ref-kandinsky">[19]</a></span>, setting out item by item the elements he employed and the effects he attributed to each. His pictures need resemble nothing, but his reasons lie on the page for anyone to examine. The indifference to likeness in literati painting ends in spirit-resonance, which by its own account can be neither learned nor stated. The difference between the two has never been one of likeness; it is one of statability. In music the same aesthetic is carried further still.</p>
+    </div>
+
     <div class="quote-head" data-lang-content="zh">
       六法精论，万古不移。然而骨法用笔以下五者可学，如其气韵，必在生知，固不可以巧密得，复不可以岁月到，<span class="volta">默契神会，不知然而然也</span>。
       <span class="src">郭若虚，《图画见闻志·论气韵非师》（11 世纪）<span class="ref-cite"><a href="#ref-guoruoxu">[17]</a></span></span>
     </div>
 
     <div data-lang-content="zh">
-      <p>谢赫在六世纪提出的六法<span class="ref-cite"><a href="#ref-xiehe">[16]</a></span>，是中国画论的总纲，居于首位的是气韵生动，其次才是用笔、象形、赋彩、位置与摹写。五百年后，郭若虚为这六条排出了一个影响深远的等级：后五项可以学，唯独气韵学不来，精巧细密的功夫够不着它，经年累月的磨炼也到不了它，它只能生而知之，靠的是默契神会，连画的人自己也不知其所以然。这等于把一门艺术的最高价值正式放到了传授与努力所及的范围之外。他在同一篇里还说，没有气韵的画纵然竭尽巧思，也不过是工匠的活计，「虽曰画而非画」，又引了轮扁不能把手艺传给儿子的故事来作证，《庄子》里那个关于车轮的寓言，至此成了绘画的最高准则。</p>
+      <p>谢赫在六世纪提出的六法<span class="ref-cite"><a href="#ref-xiehe">[16]</a></span>，是中国画论的总纲，居于首位的是气韵生动，其次才是用笔、象形、赋彩、位置与摹写。五百年后，郭若虚为这六条排出了一个影响深远的等级：后五项可以学，唯独气韵不可学，精巧细密的功夫不能得之，经年累月的磨炼亦不能至，它只能生而知之，靠的是默契神会，连画的人自己也不知其所以然。这等于把一门艺术的最高价值正式放到了传授与努力所及的范围之外。他在同一篇里还说，没有气韵的画纵然竭尽巧思，也不过是工匠之事，「虽曰画而非画」，又引了轮扁不能把手艺传给儿子的故事来作证，《庄子》里那个关于车轮的寓言，至此成了绘画的最高准则。</p>
 
-      <p>气韵既然学不来，它从哪里来便成了问题，郭若虚的回答是从人品里来。他说古来的名迹多出于「轩冕才贤，岩穴上士」之手，也就是做官的贤者和隐居的高士，「人品既已高矣，气韵不得不高」。于是一幅画的高下最终要看画的人是谁，评画的标准从画面移到了画家的身份上。后来的文人画一路沿着这个方向走下去，苏轼说以形似论画是儿童的见识，倪瓒自称作画不过是逸笔草草、聊以自娱，董其昌索性把画家分成南北二宗，文人一派是可以顿悟的正宗，画工一派则是「非吾曹当学」的苦功夫。品评的语言也与此相称，画分神、妙、能、逸诸品，哪一幅入哪一品，凭的是鉴赏者的一句断语，旁人若是不服，得到的回答多半是你还没有看懂。</p>
+      <p>气韵既不可学，其来源便成了问题，郭若虚的回答是人品。他说古来的名迹多出于「轩冕才贤，岩穴上士」之手，也就是做官的贤者和隐居的高士，「人品既已高矣，气韵不得不高」。于是一幅画的高下最终取决于作画者是何人，评画的标准从画面移到了画家的身份上。后来的文人画一路沿着这个方向走下去，苏轼说以形似论画是儿童的见识，倪瓒自称作画不过是逸笔草草、聊以自娱，董其昌索性把画家分成南北二宗，文人一派是可以顿悟的正宗，画工一派则是「非吾曹当学」的苦功夫。品评的语言也与此相称，画分神、妙、能、逸诸品，哪一幅入哪一品，凭的是鉴赏者的一句断语，旁人若有异议，所得的答复多半是尚未看懂。</p>
 
-      <p>同一个时期的欧洲走的是另一条路。1435 年，阿尔贝蒂（Leon Battista Alberti）在《论绘画》<span class="ref-cite"><a href="#ref-alberti1435">[18]</a></span>里把透视写成了几何学，画面上的远近从此可以用尺规来作图和检验；其后的画家研究解剖、光影和色彩，一个学徒该学什么，学到什么程度算是合格，都有章可循，达·芬奇甚至径直把绘画称作一门科学。这并不是说欧洲的绘画里没有无法言传的东西，一位大师与一位合格的画师之间的距离，同样不是哪一本教科书能够填平的。分别在于，那里能够说清楚的部分都被说清楚了，说不清的那一点天分是加在一个公开的基础之上的；而在气韵之说里，说不清的东西被放在了最上面，能够说清楚的五项反倒成了不足为贵的匠人之事。</p>
+      <p>同一个时期的欧洲走的是另一条路。1435 年，阿尔贝蒂（Leon Battista Alberti）在《论绘画》<span class="ref-cite"><a href="#ref-alberti1435">[18]</a></span>里把透视写成了几何学，画面上的远近从此可以用尺规来作图和检验；其后的画家研究解剖、光影和色彩，一个学徒该学什么，学到什么程度算是合格，都有章可循，达·芬奇甚至径直把绘画称作一门科学。这并不是说欧洲的绘画里没有无法言传的东西，一位大师与一位合格的画师之间的距离，同样不是哪一本教科书能够填平的。分别在于，凡能言明者在那里皆已言明，无法言明的那一点天分是加在一个公开的基础之上的；而在气韵之说里，无法言明者被置于最高之处，可以言明的五项反倒成了不足为贵的匠人之事。</p>
 
-      <p>为文人画辩护的人常说，不求形似恰恰是它的高明之处，欧洲人要到二十世纪才懂得摆脱对物象的摹仿，中国的画家早在宋元就已经走到了那里。这个说法把两件事混在了一起。康定斯基走向抽象的时候，先写了《论艺术中的精神》（<span class="lat" lang="de">Über das Geistige in der Kunst</span>），后来又写了《点、线、面》（<span class="lat" lang="de">Punkt und Linie zu Fläche</span>）<span class="ref-cite"><a href="#ref-kandinsky">[19]</a></span>，把他所用的每一种元素、每一种元素何以产生某一种效果，逐条写给人看；他的画可以不像任何东西，他的道理却是摆在纸面上任人检验的。文人画的不求形似则以气韵为归宿，而气韵按照它自己的说法是不可学也不可说的。两者的分别从来不在于像与不像，而在于说得清与说不清。这同一种审美到了音乐里，样子还要更彻底一些。</p>
+      <p>为文人画辩护的人常说，不求形似恰恰是它的高明之处，欧洲人要到二十世纪才懂得摆脱对物象的摹仿，中国的画家早在宋元就已经走到了那里。这一说法混淆了两件事。康定斯基走向抽象的时候，先写了《论艺术中的精神》（<span class="lat" lang="de">Über das Geistige in der Kunst</span>），后来又写了《点、线、面》（<span class="lat" lang="de">Punkt und Linie zu Fläche</span>）<span class="ref-cite"><a href="#ref-kandinsky">[19]</a></span>，把他所用的每一种元素、每一种元素何以产生某一种效果，逐条写给人看；他的画可以不像任何东西，他的道理却是摆在纸面上任人检验的。文人画的不求形似则以气韵为归宿，而气韵按照它自己的说法是不可学也不可说的。两者的分别从来不在于像与不像，而在于可否言传。同一种审美到了音乐之中，表现得更为彻底。</p>
     </div>
 
     <!-- ═══ §IV 何劳弦上声 ═════════════════════════════════════════ -->
@@ -227,6 +321,29 @@
       <span data-lang-content="en">Why Trouble the Strings</span>
       <span data-lang-content="zh">何劳弦上声 · Why Trouble the Strings</span>
     </h2>
+
+    <div class="quote-head" data-lang-content="en">
+      He had no understanding of music, yet he kept a plain zither without strings or studs; whenever friends gathered over wine he would stroke it and join in, saying: "If one only knows the meaning within the zither, <span class="volta">why trouble the strings for sound</span>?"
+      <span class="src"><em>Jinshu</em>, "Biographies of Recluses," on Tao Qian, paraphrased <span class="ref-cite"><a href="#ref-wuxianqin">[24]</a></span></span>
+    </div>
+    <div class="quote-head quote-head--second" data-lang-content="en">
+      All tones arise from the human heart. Feeling stirs within and takes shape in sound; sound formed into pattern is called tone. Hence the tones of a well-governed age are calm and joyful, and its government is harmonious; the tones of a disordered age are resentful and angry, and its government is perverse; the tones of a perishing state are mournful and brooding, and its people are in distress. <span class="volta">The way of sound and tone is one with government</span>.
+      <span class="src"><em>Yueji</em> (Record of Music), in the <em>Book of Rites</em>, paraphrased <span class="ref-cite"><a href="#ref-yueji">[20]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>Tao Yuanming kept a zither without strings. The anecdote first appears in Shen Yue's <em>Songshu</em>, and the couplet quoted above was added when the <em>Jinshu</em> was compiled under the Tang. Later men of letters cherished the story as the summit of musical understanding: the true connoisseur apprehends the meaning within the zither, and the sound produced on its strings becomes dispensable. The story is continuous with the saying in the <em>Laozi</em> that the greatest tone is all but soundless, and it matches the doctrine of spirit-resonance exactly. What is essential to painting does not lie on the painted surface, and what is essential to music does not lie in the sound. The quality most prized in <em>minyue</em>, its <em>yunwei</em> (韵味) or lingering flavor, is of this kind: the manner in which a single tone is shaken, bent, and released is said to be accessible only to those who have played it themselves under a master, and it can be neither written into the score nor argued in words. A musical aesthetic that takes soundlessness for its highest state will not expend much effort on the organization of sound.</p>
+
+      <p>The Confucian classics reach the same result from another direction. The <em>Yueji</em> is the most authoritative ancient Chinese text on music, and its entire interest in sound lies outside sound. The clause "sound formed into pattern is called tone" touches the question of how sound is organized, yet the text does not pause there; the "hence" that follows turns at once to order and disorder in the state. Elsewhere in the same text the five notes of the scale are assigned to ruler, ministers, people, affairs, and things, so that a disordered <em>gong</em> signifies an arrogant ruler and a disordered <em>shang</em> corrupt officials, and the scale becomes a diagram of the court. The highest form of listening, on this account, is to examine music in order to know the government, and the ear must pass through the music to reach politics. What Hanslick sought to expel is here the whole content of music. The chain that Weber describes leads, link by link, into the interior of sound; the chain of the <em>Yueji</em>, from sound to tone, from tone to music, and from music to government, leads out of it.</p>
+
+      <p>The study of pitch followed the same course. The dynastic histories commonly joined pitch and the calendar in a single treatise, called from the <em>Hanshu</em> onward the Treatise on Pitch-pipes and the Calendar <span class="ref-cite"><a href="#ref-hanshu">[21]</a></span>. The length of the Huangzhong pipe was held to be the origin of all weights and measures, and the pipes were filled with reed ash that was supposed to stir of itself when the corresponding solar term arrived. The discipline was less a theory of music than an institution by which the dynasty calibrated time and measure. Its mathematical attainment is beyond dispute. In the Wanli era Zhu Zaiyu calculated twelve-tone equal temperament, which he called the "new method of exact ratios," and in 1606 he presented his collected writings on music to the throne <span class="ref-cite"><a href="#ref-zhuzaiyu">[22]</a></span>; yet the result altered the making of no instrument and the tuning of no ensemble, while in Europe the same mathematics was gradually built into keyboard instruments and became the basis of the tonal system. The reason is not obscure. Those who calculated pitch were scholars, and those who played were for the most part hereditary musicians of debased legal status. The two groups were separated not merely by literacy but by the whole social order; learning that was not answerable to performance could do nothing for it.</p>
+
+      <p>Notation is a further instance. <em>Gongche</em> notation records the skeleton of a melody and indicates meter only loosely by beat marks, the ornamentation in performance being left entirely to the teaching received. The tablature of the <em>qin</em> specifies string, stopping position, and fingering but not rhythm, so that an old score must be reconstructed by the player before it can be performed, and different players produce markedly different pieces from the same score. Notation of this kind is a memorandum for those who already know the music. It cannot align several parts on one page and therefore cannot be used to work out the relations between parts; it can record music but cannot serve to conceive it. More telling still is the numbered notation that <em>minyue</em> players most often use today. The method goes back to Rousseau in the eighteenth century, was given its present form in nineteenth-century France, and reached China by way of Japan with the school songs of the early twentieth century. Even the notation by which <em>minyue</em> is now transmitted was taken from elsewhere.</p>
+
+      <p><em>Minyue</em> therefore satisfies none of the four tests, and its characteristic musical features can be read as direct consequences of the four deficiencies. Without a full score there are no independent parts, and ensemble playing consists of many players ornamenting one melody. Without a unified temperament, modulation requires a change of instrument or a shifting of bridges and cannot function as a structural device. Without a written theory of form, a piece can be extended only by stringing together labeled tunes, altering the metrical pattern, or increasing the tempo. Without authors and fixed texts, a piece changes with school and region, the music of one age is seldom handed on whole to the next, and what remains of the banquet music of the Tang must now be sought in the court music of Japan. As for listening, this music served as the ceremonial of sacrifice and court, the accompaniment of banquets and of opera, or the wind and percussion of weddings and funerals. Even the <em>qin</em>, the most esteemed of its instruments, was glossed under the Han as "restraint" <span class="ref-cite"><a href="#ref-baihutong">[23]</a></span>: it was played to discipline the temperament and was never an art intended solely for listening.</p>
+
+      <p>The weightiest confirmation of this judgment comes from the history of <em>minyue</em> itself. Since Liu Tianhua and others called in the 1920s for the improvement of national music, and above all since the 1950s, its course can be summarized as a series of borrowings from the rationalist repertoire: equal temperament was adopted, silk strings gave way to steel, keys were added to the <em>sheng</em> and the <em>suona</em>, the <em>zheng</em> was enlarged from sixteen strings to twenty-one, melodies were harmonized, and the instruments were assembled into an orchestra on the symphonic model, in which the bass is to this day usually entrusted to cellos and double basses. These reforms are often cited as proof that <em>minyue</em> can be modernized. Each of them, however, made good precisely one of the four deficiencies, so that the list of reforms reads as a list of what was lacking, and the severest critics of the tradition prove to have been its own reformers. The tradition of the unsayable is not without assets. It has left an immense stock of melodies, and the question is what is to become of them.</p>
+    </div>
 
     <div class="quote-head" data-lang-content="zh">
       性不解音，而畜素琴一张，弦徽不具，每朋酒之会，则抚而和之，曰：「但识琴中趣，<span class="volta">何劳弦上声</span>！」
@@ -238,7 +355,7 @@
     </div>
 
     <div data-lang-content="zh">
-      <p>陶渊明有一张没有弦的琴，这件事最早见于沈约的《宋书》，到了唐人修《晋书》的时候，又添上了题引里的这两句话。后世的文人极爱这个故事，把它当作知音的极致：真正懂得琴的人领会的是琴中之趣，弦上发出来的声音反倒成了可有可无的东西。它与《老子》的「大音希声」一脉相承，也同上一节的气韵之说如出一辙，绘画的要害不在画面，音乐的要害也不在声音。民乐里人们最看重的韵味，说的正是这样一种东西：一个音怎样揉、怎样滑、怎样收，其中的妙处据说只有亲手弹过、又得了师傅真传的人才能体会，写不进谱里，也讲不成道理。一种把无声悬为最高境界的音乐审美，自然不会在声音的组织上多费心思。</p>
+      <p>陶渊明蓄有一张无弦之琴，这件事最早见于沈约的《宋书》，到了唐人修《晋书》的时候，又添上了题引里的这两句话。后世文人对这则故事推崇备至，把它当作知音的极致：真正懂得琴的人领会的是琴中之趣，弦上发出来的声音反倒成了可有可无的东西。它与《老子》的「大音希声」一脉相承，也同上一节的气韵之说如出一辙，绘画的要害不在画面，音乐的要害也不在声音。民乐里人们最看重的韵味，说的正是这样一种东西：一个音如何吟揉、如何滑动、如何收束，其中的妙处据称唯有亲手操弄并得师承真传者方能体会，既无法写入谱中，也无法形诸论说。一种把无声悬为最高境界的音乐审美，自然不会在声音的组织上多费心思。</p>
 
       <p>儒家的经典从另一个方向得出了同样的结果。《乐记》是中国古代论乐文字当中地位最高的一篇，而它对声音的全部兴趣，都落在声音以外的地方。「声成文，谓之音」一句，本已触及声音如何组织成形的问题，文章却并不在此停留，紧接着的「是故」二字便把话头引向了治乱兴亡，安以乐者其政和，怨以怒者其政乖，哀以思者其民困。同一篇里，五声被逐一派给了君、臣、民、事、物，宫音乱则其君骄，商音乱则其官坏，一个音阶于是成了一幅朝廷的示意图；而聆听的最高境界，按照它的说法是「审乐以知政」，听者的耳朵须穿过音乐去辨认政治。汉斯立克所要驱逐出去的东西，在这里恰恰是音乐的全部内容，马克斯·韦伯所描述的那根链条一环一环地通向声音的内部，《乐记》的这根链条却由声而音、由音而乐、由乐而政，一环一环地通向了声音的外面。</p>
 
@@ -246,7 +363,7 @@
 
       <p>记谱的情形亦复如是。工尺谱所记的只是旋律的骨干，节拍仅以板眼略加标示，实际演奏时的加花润腔全凭师承；古琴的减字谱记下了弦序、徽位与指法，却不记节奏，一份古谱要重新成为可以弹奏的音乐，须经琴人「打谱」，而不同琴人打出来的往往是面目迥异的曲子。这样的谱是写给已经学会的人作备忘之用的，它无法把几个声部上下对齐地写在同一页上，也就无法让人在纸面上经营声部之间的关系，换言之，它能够记录音乐，却不能够用来构思音乐。更耐人寻味的是今天民乐演奏者手中最常见的简谱，这种以数字记音的办法出自十八世纪的卢梭，在十九世纪的法国经人改良成形，二十世纪初才随着学堂乐歌经由日本传入中国，连民乐如今赖以传习的记谱法，也是从别处拿来的。</p>
 
-      <p>于是那四项检验，在这里没有一项能够通过，而民乐在音乐形态上的种种特征，正可以看作这四项缺失的直接后果。没有总谱，便没有彼此独立的声部，合奏只能是众人各自加花地奏同一条旋律；没有统一的律制，转调便成了更换乐器或挪动琴码的体力活，无法充当结构的手段；没有成文的曲式之学，乐曲的展开便只能依靠曲牌的连缀、板式的更替和速度的递增；没有署名的作者与固定的文本，同一支曲子便随着流派与地域不断变形，前代的音乐也就难以完整地传到后代，唐代的燕乐今天要到日本的雅乐里去寻找遗存。至于聆听，这种音乐或是祭祀与朝会的仪节，或是宴饮的陪衬，或是戏曲的伴奏，或是婚丧的吹打，即便是地位最高的古琴，汉代人对它的解释也是「琴者，禁也」<span class="ref-cite"><a href="#ref-baihutong">[23]</a></span>，弹琴是为了约束性情，它从来不是一门专供聆听的艺术。</p>
+      <p>于是那四项检验，在这里没有一项能够通过，而民乐在音乐形态上的种种特征，正可以看作这四项缺失的直接后果。没有总谱，便没有彼此独立的声部，合奏只能是众人各自加花地奏同一条旋律；没有统一的律制，转调便成了更换乐器或移动琴码的劳作，无法充当结构的手段；没有成文的曲式之学，乐曲的展开便只能依靠曲牌的连缀、板式的更替和速度的递增；没有署名的作者与固定的文本，同一支曲子便随着流派与地域不断变形，前代的音乐也就难以完整地传到后代，唐代的燕乐今天要到日本的雅乐里去寻找遗存。至于聆听，这种音乐或是祭祀与朝会的仪节，或是宴饮的陪衬，或是戏曲的伴奏，或是婚丧的吹打，即便是地位最高的古琴，汉代人对它的解释也是「琴者，禁也」<span class="ref-cite"><a href="#ref-baihutong">[23]</a></span>，弹琴是为了约束性情，它从来不是一门专供聆听的艺术。</p>
 
       <p>对这一判断最有分量的印证来自民乐自身的历史。自 1920 年代刘天华等人倡言「国乐改进」以来，尤其是 1950 年代以后，民乐所做的事情几乎可以概括为向理性主义的那一套办法逐项借贷：律制改从十二平均律，丝弦换成钢弦，笙与唢呐加上了按键，古筝从十六弦增至二十一弦，旋律配上了和声，乐器按照交响乐队的声部组成了乐团，而低音声部至今仍多由大提琴和低音提琴担任。常有人以这些改革为据，说民乐同样可以现代化，可是每一项改革所补上的恰恰是四项检验中的一项，改革的清单读起来便是一份缺项的清单，一个传统最为严厉的批评者，原来正是它自己的改革者。意会的传统并非一无所有，它留下了数不清的曲调，问题只在于这些曲调的出路。</p>
     </div>
@@ -256,6 +373,27 @@
       <span data-lang-content="en">Iron into Gold</span>
       <span data-lang-content="zh">点铁成金 · Iron into Gold</span>
     </h2>
+
+    <div class="quote-head" data-lang-content="en">
+      When Du Fu wrote poetry and Han Yu wrote prose, not a single word was without a source; later readers, having read little, supposed that Han and Du had coined these phrases themselves. Those of old who truly could write were able to smelt and cast the ten thousand things: though they took the stale words of the ancients into their own brush and ink, it was like a grain of elixir that <span class="volta">touches iron and turns it to gold</span>.
+      <span class="src">Huang Tingjian, "Letter in Reply to Hong Jufu" (late 11th century), paraphrased <span class="ref-cite"><a href="#ref-huangtingjian">[9]</a></span></span>
+    </div>
+    <div class="quote-head quote-head--second" data-lang-content="en">
+      The whole Russian symphonic school is contained in <em>Kamarinskaya</em>, just as the whole oak is in the acorn.
+      <span class="src">Pyotr Ilyich Tchaikovsky, diary (1888), paraphrased <span class="ref-cite"><a href="#ref-tchaikovsky1888">[26]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>Huang Tingjian's remark was advice on the writing of poetry, and it has more than once been accused of licensing plagiarism; Wang Ruoxu of the Jin called it "plagiarism of the cunning sort." What Huang valued, however, was plainly not the borrowed phrases but the smelting. Stale words are available to everyone and are for that reason worth little in themselves; the work of casting them into something else is what separates an author from a copyist. The distinction between iron and gold lies not in origin but in whether the material has passed through the elixir, which is to say that the value of material is conferred by the craft that works on it. Transferred from prose to music, the point is that the tunes circulating in the countryside are the stale words of music. They pass from generation to generation without an author, and whether they are pleasing is one question while whether they can become works is another.</p>
+
+      <p>In Europe the matter has an identifiable beginning. In 1848 Glinka took two Russian folk tunes, a wedding song and a dance, and wrote the orchestral <em>Kamarinskaya</em> <span class="ref-cite"><a href="#ref-glinka1848">[25]</a></span>, in which the tunes are repeated again and again while the harmony, counterpoint, and orchestration around them change. Forty years later Tchaikovsky entered in his diary the sentence quoted above. The two tunes had been sung in the Russian countryside for generations without there being, on that account, any such thing as Russian music; that came only when they were written into a score. Dvořák with the dances of Bohemia and Bartók with the peasant songs of Hungary and Romania followed the same path. Bartók's practice of carrying a phonograph into the villages and transcribing the recordings one by one into staff notation is especially significant, for a tune handed down by ear passes from the domain of the intuited into the domain of the stated at the moment it is written down.</p>
+
+      <p>The Chinese case is no different. Xian Xinghai, trained in Paris, wrote the <em>Yellow River Cantata</em> in Yan'an in 1939 <span class="ref-cite"><a href="#ref-xian1939">[27]</a></span>, setting the cries of the boatmen and the melodic idiom of northern folk song within a multi-movement structure for chorus, soloists, speaker, and orchestra. The violin concerto <em>The Butterfly Lovers</em> of 1959 <span class="ref-cite"><a href="#ref-liangzhu1959">[28]</a></span> draws on the vocal style of Yue opera and rests on sonata form. <em>The Red Detachment of Women</em> of 1964 wrote the folk songs of Hainan into the music of a ballet. What makes these works audibly Chinese is their melodies; what allows those melodies to be played by orchestras and understood by audiences everywhere is the form they have entered. The Chinese works that can today be set before the world are gold of this kind, and not the iron that has been left where it lay.</p>
+
+      <p>A folk tune left in place is folklore, of value to the student of local custom but not an artistic achievement. Even its bare preservation depends on recording and notation, the means by which sound is fixed. <em>Erquan yingyue</em> is now regarded as representative of <em>minyue</em>, yet it survives because in the summer of 1950 two conservatory scholars found the blind musician Abing, recorded him on a wire recorder, and transcribed what he played, a few months before his death. What is admired on stage and on record as music in its original state has already passed through recording, score, and concert hall, and to venerate it as something untouched is to forget how it arrived.</p>
+
+      <p>It may be objected that this arrangement inverts the proper order, the form belonging to others and the nation contributing only the seasoning, as though its music were reduced to a source of raw material. The objection mistakes who performs the transmutation. Iron is turned to gold by Huang Tingjian and not by the elixir, and the <em>Yellow River Cantata</em> was written by Xian Xinghai and not by the Paris Conservatoire. The iron is native and so is the gold; only the method of smelting is common to all, and a method that belongs to whoever has mastered it yields products that belong to whoever applied it. The aesthetic argument may rest here. It gives rise, however, to a question that lies beyond aesthetics, namely where a nation ought to place its pride.</p>
+    </div>
 
     <div class="quote-head" data-lang-content="zh">
       老杜作诗，退之作文，无一字无来处；盖后人读书少，故谓韩杜自作此语耳。古之能为文章者，真能陶冶万物，虽取古人之陈言入于翰墨，如灵丹一粒，<span class="volta">点铁成金</span>也。
@@ -267,15 +405,15 @@
     </div>
 
     <div data-lang-content="zh">
-      <p>黄庭坚这番话本是教人作诗的，后世不止一次有人指它为剽窃张目，金人王若虚便说这不过是「剽窃之黠者」。然而他所看重的显然不是那些取来的陈言，而是「陶冶」二字。陈言是人人都可以拿到的东西，正因为人人都可以拿到，它才不值什么，把它投进炉中炼成另一样东西的功夫，才是区分作者与抄手的所在。铁与金在这里的分别并不在于出身的贵贱，而在于是否经过了那一粒「灵丹」，换言之，素材的价值是由处理素材的技艺赋予的。把这层意思从文章移到音乐上来，流传于乡野之间的曲调便是音乐里的陈言，它们世代相传而无人署名，好听与否是一回事，能否成为作品则是另一回事。</p>
+      <p>黄庭坚这番话本是教人作诗的，后世不止一次有人指它为剽窃张目，金人王若虚便说这不过是「剽窃之黠者」。然而他所看重的显然不是那些取来的陈言，而是「陶冶」二字。陈言是人人都可以拿到的东西，正因其人人可得，它本身并无多少价值，把它投进炉中炼成另一样东西的功夫，才是区分作者与抄手的所在。铁与金在这里的分别并不在于出身的贵贱，而在于是否经过了那一粒「灵丹」，换言之，素材的价值是由处理素材的技艺赋予的。把这层意思从文章移到音乐上来，流传于乡野之间的曲调便是音乐里的陈言，它们世代相传而无人署名，好听与否是一回事，能否成为作品则是另一回事。</p>
 
       <p>在欧洲，这件事有一个可以确指的起点。1848 年，格林卡取了两支俄罗斯的民间曲调，一支婚礼歌，一支舞曲，写成管弦乐曲《卡玛林斯卡亚》<span class="ref-cite"><a href="#ref-glinka1848">[25]</a></span>，曲调本身一再重复，变化的是它周围的和声、对位与配器。四十年后，柴可夫斯基在日记里写下了题引中的那句话。这两支曲调在俄国的乡间早已不知唱了多少代，却从未因此而有过什么「俄罗斯音乐」，直到有人把它们写进了总谱。此后德沃夏克之于波希米亚的舞曲，巴托克之于匈牙利和罗马尼亚的农民歌曲，走的是同一条路，而巴托克带着留声机下乡、再把录下的歌声一首一首记成五线谱的做法尤其意味深长，因为一支口耳相传的曲调从被写定的那一刻起，便已经从意会的领地进入了言传的领地。</p>
 
-      <p>中国的情形并无不同。冼星海在巴黎学成归国，1939 年在延安写出《黄河大合唱》<span class="ref-cite"><a href="#ref-xian1939">[27]</a></span>，船夫号子的呼喊与北方民歌的音调，被安放进由合唱、独唱、朗诵和乐队组成的多乐章结构之中；1959 年的小提琴协奏曲《梁祝》<span class="ref-cite"><a href="#ref-liangzhu1959">[28]</a></span>取材于越剧的唱腔，支撑全曲的却是奏鸣曲式；1964 年的《红色娘子军》把海南的民歌写进了芭蕾舞剧的音乐。这几部作品里让人一听便知是中国的东西，是那些曲调，而使这些曲调得以被全世界的乐团演奏、被全世界的听众听懂的东西，则是它们所进入的形式。今天说到中国音乐可以拿出来与人相见的作品，人们想到的正是这样一些经过了陶冶的金，而不是那些仍旧留在原处的铁。</p>
+      <p>中国的情形并无不同。冼星海在巴黎学成归国，1939 年在延安写出《黄河大合唱》<span class="ref-cite"><a href="#ref-xian1939">[27]</a></span>，船夫号子的呼喊与北方民歌的音调，被安放进由合唱、独唱、朗诵和乐队组成的多乐章结构之中；1959 年的小提琴协奏曲《梁祝》<span class="ref-cite"><a href="#ref-liangzhu1959">[28]</a></span>取材于越剧的唱腔，支撑全曲的却是奏鸣曲式；1964 年的《红色娘子军》把海南的民歌写进了芭蕾舞剧的音乐。这几部作品中令人一听便知出自中国的，是那些曲调，而使这些曲调得以被全世界的乐团演奏、被全世界的听众听懂的东西，则是它们所进入的形式。今天论及中国音乐足以示人的作品，人们想到的正是这样一些经过了陶冶的金，而不是那些仍旧留在原处的铁。</p>
 
       <p>民间的曲调若是留在原处，它的身份便是民俗，对于研究风土人情的学者自有其价值，却算不得一门艺术上的成就。况且即便只是把它原样保存下来，所倚仗的也仍是录音与记谱这些把声音固定下来的办法。《二泉映月》如今被当作民乐的代表，而这支曲子之所以存世，是因为 1950 年夏天有两位音乐学院的学者带着钢丝录音机找到了阿炳，录了音，又记了谱，其时距他去世不过数月。舞台上和唱片里被人称赏的所谓原生态，早已是经由录音、乐谱和音乐厅转手之后的东西，把它当作未经触碰的本来面目加以膜拜，其实是忘记了它是怎样来到面前的。</p>
 
-      <p>有人会觉得这样的安排主次颠倒，形式是别人的，自己只出了一点调料，听上去颇有几分把本民族的音乐降为原料产地的意思。这种担心看错了炼金的人是谁。点铁成金的是黄庭坚而不是那粒灵丹，写出《黄河大合唱》的是冼星海而不是巴黎音乐学院，铁是自家的，金也是自家的，唯有那一套陶冶的办法是天下通用的，而一种办法既然谁学会了便归谁使用，用它炼出来的东西自然属于动手的人。审美上的讨论到这里可以告一段落，由它却引出了一个审美以外的问题，那就是一个民族应当把自己的骄傲放在哪里。</p>
+      <p>或有人以为这样的安排主次颠倒，形式出于他人，自己所出的不过是些许佐料，听上去颇有几分把本民族的音乐降为原料产地的意思。这种担心误认了炼金者是谁。点铁成金的是黄庭坚而不是那粒灵丹，写出《黄河大合唱》的是冼星海而不是巴黎音乐学院，铁是自家的，金也是自家的，唯有那一套陶冶的办法是天下通用的，而一种办法既然谁学会了便归谁使用，用它炼出来的东西自然属于动手的人。审美上的讨论到这里可以告一段落，由它却引出了一个审美以外的问题，那就是一个民族应当把自己的骄傲放在哪里。</p>
     </div>
 
     <!-- ═══ §VI 公共的财产 · Gemeingut ═════════════════════════════ -->
@@ -283,6 +421,24 @@
       <span data-lang-content="en">Common Property · Gemeingut</span>
       <span data-lang-content="zh">公共的财产 · Gemeingut</span>
     </h2>
+
+    <div class="quote-head" data-lang-content="en">
+      <span class="orig-de" lang="de">An die Stelle der alten lokalen und nationalen Selbstgenügsamkeit und Abgeschlossenheit tritt ein allseitiger Verkehr, eine allseitige Abhängigkeit der Nationen von einander. Und wie in der materiellen, so auch in der geistigen Produktion. Die geistigen Erzeugnisse der einzelnen Nationen werden Gemeingut. Die nationale Einseitigkeit und Beschränktheit wird mehr und mehr unmöglich, und aus den vielen nationalen und lokalen Literaturen bildet sich eine Weltliteratur.</span>
+      <span class="tr-en">In place of the old local and national seclusion and self-sufficiency, we have intercourse in every direction, universal inter-dependence of nations. And as in material, so also in intellectual production. The intellectual creations of individual nations become common property. National one-sidedness and narrow-mindedness become more and more impossible, and from the numerous national and local literatures, there arises a world literature.</span>
+      <span class="src">Karl Marx and Friedrich Engels, <em>Manifest der Kommunistischen Partei</em> (1848), trans. Samuel Moore (1888) <span class="ref-cite"><a href="#ref-marx1848">[29]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>What can be stated has an evident property: it can be possessed by anyone prepared to learn it. A craft that has been written into textbooks can no longer be monopolized by the place that devised it, and Marx and Engels, discussing the world market in 1848, extended the point in passing to literature. They did not predict the disappearance of national literatures. Their claim was that no literature could any longer serve, behind closed doors, as its own measure, and that all would merge into a world literature (<span class="lat" lang="de">Weltliteratur</span>), since the intellectual creation of one nation, once achieved, becomes <span class="lat" lang="de">Gemeingut</span>, property held in common by all. Chinese has an older and more exact word for this, <span class="term">gongqi</span> (公器), the common instrument. The character <em>qi</em> carries at least three senses here. It is the instrument of music: a violin, a trumpet, an entire orchestra. It is the vessel that, in the phrase "a common instrument of all under heaven," belongs to no single house. And it is the <em>qi</em> that late Qing scholars opposed to <em>dao</em> when they debated substance and function, meaning technique, institution, and form as distinct from spirit. The convergence of the three senses on one character is not accidental, for a technique or a form that has matured to the point at which anyone can learn it ceases to be the exclusive possession of its place of origin.</p>
+
+      <p>A question concerning national sentiment can now be answered. That a nation's confidence must rest on what is its own is among the least disputed of contemporary assumptions; the disagreement lies in what "its own" denotes. The prevailing view identifies it with inherited forms and holds that only a story told with native instruments, native brushwork, and native theater is truly a nation's story. <em>Minyue</em>, ink painting, and traditional opera thereby become the repositories of national self-respect, and any criticism of them is readily heard as disrespect toward the nation. What truly belongs to a nation and cannot be delegated, however, is its story: what it has undergone, what it remembers, what it takes pride in, and what it is ashamed of. The instruments with which that story is told need not come from its own workshop. National confidence consists in taking up the instruments common to the world and telling one's story so that anyone can understand it and none can refuse to acknowledge it. To rest self-respect on a set of forms used only by one's own people, whose merits cannot even be stated, is to mistake origin for ownership.</p>
+
+      <p>Most of the artistic forms now current throughout the world assumed their present shape after the Industrial Revolution. Photography dates from 1839 and is itself a product of optics and chemistry. The rules of football, athletics, and tennis were written down clause by clause in Britain in the second half of the nineteenth century, and international competition became possible only afterward. The symphony has a longer history, but the modern orchestra is equally a creation of the industrial age: valves for brass instruments appeared in the 1810s, the new key system of the flute and the iron frame of the piano followed within decades, and the public concert hall, the conservatory, and the music publishing trade all took shape within the same hundred years. These forms share one feature that should not be overlooked. Their rules are public, their methods of training are written into textbooks, and their standards of judgment are open to inspection. The Industrial Revolution carried European power across the world, which explains why these forms spread; it does not explain why they took root where they arrived. They took root because they had already been made accessible to anyone.</p>
+
+      <p>The inference from origin to ownership fails as soon as it is applied in the opposite direction. Paper, printing, gunpowder, and the compass originated in China, and the pride that the Chinese take in the Four Great Inventions is pride in the fact that they left China and became the property of the world. No one has described the European use of paper for printing as deference to China, and no European mathematician has felt diminished by numerals that reached Europe from India through the Arab world. To be adopted by all of humanity is the highest recognition a thing can receive, and the principle cannot be invoked only when it is convenient. The symphony stands to the Chinese of today as paper stood to Gutenberg: what is taken up and used well becomes one's own.</p>
+
+      <p>A familiar objection holds that the universal is merely the standard of the powerful and that whoever adopts another's forms must accept another's verdict. These forms did arrive with gunboats and merchant ships, and the first judges were without exception Europeans; once a form is public, however, the bench cannot be held. Jazz arose among Black communities in the American South, used European instruments and harmony, and rewrote European assumptions about rhythm and improvisation. In the hands of García Márquez the novel became something that European novelists had to learn from a Colombian. Seiji Ozawa served as music director of the Vienna State Opera, and East Asian jurors have long been a common sight at the major international competitions. Only those who enter can alter the rules. Those who remain outside can neither change the rules within nor produce rules that others are bound to observe, and what they guard is a pride that, never having been compared with anything, cannot be demonstrated. Whether a nation can adopt the instruments of others while keeping its own Way unchanged was the subject of a long dispute more than a century ago.</p>
+    </div>
 
     <div class="quote-head" data-lang-content="zh">
       <span class="orig-de" lang="de">An die Stelle der alten lokalen und nationalen Selbstgenügsamkeit und Abgeschlossenheit tritt ein allseitiger Verkehr, eine allseitige Abhängigkeit der Nationen von einander. Und wie in der materiellen, so auch in der geistigen Produktion. Die geistigen Erzeugnisse der einzelnen Nationen werden Gemeingut. Die nationale Einseitigkeit und Beschränktheit wird mehr und mehr unmöglich, und aus den vielen nationalen und lokalen Literaturen bildet sich eine Weltliteratur.</span>
@@ -297,7 +453,7 @@
 
       <p>今天通行于世界的那些艺术形式，大多是在工业革命之后才定型为如今的面貌的。摄影诞生于 1839 年，本身即是光学与化学的产物；足球、田径和网球的规则直到十九世纪下半叶才在英国被逐条写定，国际间的比赛是在那以后才成为可能的事情；交响乐的历史固然更为久远，然而今日的乐队同样是工业时代的造物，铜管乐器上的活塞出现于 1810 年代，长笛的新式按键与钢琴的铸铁骨架在随后的几十年间相继问世，公共音乐厅、音乐学院和乐谱出版业也都成形于这一百年之内。这些形式之间有一个不容忽视的共同点，即规则是公开的，训练的方法已经写进教材，评判的标准也摆在明处。工业革命把欧洲的力量带到了世界各地，这固然解释了它们何以得到传播，却解释不了它们何以能够在传播之后于异地生根，后者的原因在于它们早已被做成了任何人都可以进入的样子。</p>
 
-      <p>将出身认作归属的道理，只需反过来用上一次便难以成立。纸、印刷术、火药和指南针皆出自中国，中国人以四大发明为荣，所引以为荣的恰恰是它们走出了中国而成为全世界的东西；欧洲人以纸印书，从未有人说那是仰慕华风，阿拉伯数字经由印度与阿拉伯世界传入欧洲，也不曾有哪一位欧洲的数学家因此觉得矮人一头。一样东西为全人类所采用，原是它所能得到的最高的承认，而这条道理显然不能只在对自己有利的时候才算数。交响乐之于今日的中国人，与纸张之于古登堡并无二致，拿过来用并且用得好，它便是自己的。</p>
+      <p>将出身认作归属的道理，只需反过来用上一次便难以成立。纸、印刷术、火药和指南针皆出自中国，中国人以四大发明为荣，所引以为荣的恰恰是它们走出了中国而成为全世界的东西；欧洲人以纸印书，从未有人说那是仰慕华风，阿拉伯数字经由印度与阿拉伯世界传入欧洲，也不曾有哪一位欧洲的数学家因此自觉低人一等。一样东西为全人类所采用，原是它所能得到的最高的承认，而这条道理显然不能只在对自己有利的时候才算数。交响乐之于今日的中国人，与纸张之于古登堡并无二致，取而用之并且用之得当，它便是自己的。</p>
 
       <p>常见的一种反驳认为，所谓普遍不过是强者的标准，用了别人的形式，便不得不接受别人的裁判。这些形式的确是随着炮舰与商船来到世界各地的，裁判席上最初坐着的也的确无一不是欧洲人，然而形式一旦公开，裁判席便再也守不住了。爵士乐出自美国南方的黑人社群，所用的是欧洲的乐器与和声，却把欧洲人关于节奏与即兴的成见整个改写了一遍；长篇小说到了加西亚·马尔克斯手中，欧洲的小说家反过来要向一个哥伦比亚人学习如何讲故事；小泽征尔出任过维也纳国家歌剧院的音乐总监，而在各大国际比赛的评委席上，东亚的面孔也早已不是稀客。唯有入场的人才谈得上修改规则，立于场外者既改变不了场内的规则，也拿不出一套足以令他人遵守的规则，他所守护的不过是一份无人与之比较、因而也无从证明的骄傲。至于一个民族能否只取别人的器而原封不动地守住自己的道，一百多年前有过一场漫长的争论。</p>
     </div>
@@ -308,13 +464,30 @@
       <span data-lang-content="zh">无其器则无其道 · No Instrument, No Way</span>
     </h2>
 
+    <div class="quote-head" data-lang-content="en">
+      <span class="volta">That without the instrument there is no Way</span> is something few have been able to say, yet it is assuredly so. In the primeval age there was no Way of bowing and yielding; in the time of Yao and Shun there was no Way of punitive expedition; the Han and the Tang did not have the Way of today; and so there are many Ways of years to come that today does not have.
+      <span class="src">Wang Fuzhi, <em>Zhouyi waizhuan</em> <span class="ref-cite"><a href="#ref-wangfuzhi">[30]</a></span>, as quoted by Tan Sitong in his letter to Bei Yuanzheng <span class="ref-cite"><a href="#ref-tansitong">[31]</a></span>, paraphrased</span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>In the classical ordering the Way stands above the instrument. The Commentary on the <em>Book of Changes</em> defines what is above form as the Way (<em>dao</em>) and what is within form as the instrument (<em>qi</em>), so that the instrument merely bears and applies the Way. Wang Fuzhi reversed the order. On his view the Way does not hover above things awaiting embodiment; a given Way exists only once the corresponding instrument exists. The primeval age had no rites of deference, the age of Yao and Shun had no doctrine of righteous war, the Han and the Tang lacked the norms of later times, and by the same reasoning many Ways of the future do not yet exist because the instruments that will bear them have not yet been made. After the defeat of 1895, Tan Sitong copied the passage in full into a long letter to his friend Bei Yuanzheng, and his purpose is plain. If the Way exists by virtue of the instrument, then a change of instruments cannot leave the Way intact, and the hope of preserving the old Way while adopting only the new instruments is incoherent.</p>
+
+      <p>The view he opposed received two famous formulations in East Asia. In 1854 Sakuma Shōzan, writing in prison, advocated "Eastern ethics, Western technique" <span class="ref-cite"><a href="#ref-sakuma1854">[33]</a></span>. In 1898 Zhang Zhidong published his <em>Exhortation to Learning</em> <span class="ref-cite"><a href="#ref-zhangzhidong1898">[32]</a></span>, which classed the Four Books and Five Classics, Chinese history, statecraft, and geography as old learning and Western government, technology, and history as new learning, and summed the matter up in the phrase "old learning as substance, new learning as function." The two formulas are of one kind. Both assume that a nation can be divided into an inner layer, which is fundamental and may not be altered, and an outer layer of equipment that may be acquired at will. Both, that is, presuppose that the Way and the instrument can be separated, and this is exactly what Wang Fuzhi denied.</p>
+
+      <p>The later divergence of the two countries turned not on whether the formula was professed but on what was assigned to the inner layer. In thirty years of Self-Strengthening, China acquired warships, guns, and machinery, while the examination system through which scholars rose remained in force until 1905 and the system of learning was left untouched. By the time Zhang wrote, schools, finance, and law had been admitted among the things that might be learned, yet he continued to insist that human relations, the teaching of the sages, and the disposition of the mind were not subject to change. Meiji Japan reserved far less for the "Japanese spirit," in the main the emperor and the ethic of loyalty and filial piety; constitution, legal codes, army, and schools were all remade on Western lines, and music with them. In 1879 the Ministry of Education established its Music Investigation Committee, in the following year it engaged the American Luther Whiting Mason, and the primary school songbooks that followed <span class="ref-cite"><a href="#ref-shoka1881">[34]</a></span> set new Japanese words for the most part to European and American melodies. The Western scale thus entered every primary classroom, and when the two countries went to war in 1894 the children of one of them had been singing such songs for more than a decade.</p>
+
+      <p>China's new music arrived by this very route. At the end of the Qing, students returning from Japan brought back the practice of school singing, and the best known of the resulting school songs, "Farewell" (<em>Songbie</em>), has a melody by the American John P. Ordway that had first been given Japanese words under the title <em>Ryoshū</em> and for which Li Shutong, on his return from Japan, wrote a Chinese text. An American tune, passed through Japanese hands, became the sound that the Chinese have associated with parting for a hundred years, and those who sing it have never felt it to be foreign. Wang Fuzhi's proposition could hardly be confirmed more concretely. First there existed an instrument of this kind, a song that could be written in notation, accompanied on the harmonium, and sung in unison in a classroom; then there existed this way of singing about parting, which had not existed in China before and which no one would now deny to be Chinese.</p>
+
+      <p>Japan, too, once attempted to turn back. In 1942 a group of scholars and writers met in Tokyo for a symposium entitled "Overcoming Modernity," which proposed to pass beyond the Western modern age and find a path of Japan's own. It was the wartime Japanese form of the separate path, and it ended three years later in defeat. The respect that Japan regained after the war was earned by Akira Kurosawa, who took the Golden Lion at Venice in 1951, by Seiji Ozawa, who later directed the Vienna State Opera, and by others who told Japanese stories with such common instruments as film and the symphony orchestra. The recurrent fear that a nation which exchanges all its instruments will have nothing left to distinguish it still treats the Way as something that can be preserved apart from the instrument. What is irreplaceable in a nation is its experience and what it has to say, and these can be said only with the best instruments of the age. Whether what is then said is the nation's own voice is a question that "Farewell" has already answered.</p>
+    </div>
+
     <div class="quote-head" data-lang-content="zh">
       <span class="volta">无其器则无其道</span>，人鲜能言之，而固其诚然者也。洪荒无揖让之道，唐、虞无吊伐之道，汉、唐无今日之道，则今日无他年之道多矣。
       <span class="src">王夫之，《周易外传》<span class="ref-cite"><a href="#ref-wangfuzhi">[30]</a></span>；谭嗣同《报贝元徵》引 <span class="ref-cite"><a href="#ref-tansitong">[31]</a></span></span>
     </div>
 
     <div data-lang-content="zh">
-      <p>古人谈道与器，向来是道在上而器在下，《易传》说形而上者谓之道，形而下者谓之器，器不过是道的承载与应用。王夫之把这个次序颠倒了过来。在他看来，道并不悬在器物之上等着降临，有了某一种器，才有属于这种器的道，洪荒之世没有揖让的礼数，唐虞之时没有吊民伐罪的道理，汉唐也没有后世才有的种种规矩，依此类推，将来的许多道今天还不存在，因为承载它们的器今天还没有造出来。甲午战败之后，谭嗣同在写给友人贝元徵的长信里整段抄下了这番话，用意十分明白：倘若道是随着器而有的，那么器一旦更换，道便不可能原封不动，想要守住旧日的道而只换上新式的器，从道理上便讲不通。</p>
+      <p>古人谈道与器，向来是道在上而器在下，《易传》说形而上者谓之道，形而下者谓之器，器不过是道的承载与应用。王夫之把这个次序颠倒了过来。在他看来，道并不悬在器物之上等着降临，有了某一种器，才有属于这种器的道，洪荒之世没有揖让的礼数，唐虞之时没有吊民伐罪的道理，汉唐也没有后世才有的种种规矩，依此类推，将来的许多道今天还不存在，因为承载它们的器今天还没有造出来。甲午战败之后，谭嗣同在写给友人贝元徵的长信里整段抄下了这番话，用意十分明白：倘若道是随着器而有的，那么器一旦更换，道便不可能原封不动，想要守住旧日的道而只换上新式的器，在道理上便无法成立。</p>
 
       <p>他所针对的那种想法，在东亚有过两个著名的表述。1854 年，佐久间象山在狱中写下《省諐录》，主张「东洋道德，西洋艺术」<span class="ref-cite"><a href="#ref-sakuma1854">[33]</a></span>，这里的艺术指的是技术；1898 年，张之洞刊行《劝学篇》<span class="ref-cite"><a href="#ref-zhangzhidong1898">[32]</a></span>，把四书五经、中国史事、政书和地图归为旧学，把西政、西艺和西史归为新学，而后一言以蔽之，「旧学为体，新学为用」。两句话如出一辙，都相信一个民族可以把自己分成里外两层，里面一层是不可更易的根本，外面一层是可以随时添置的器具，换言之，都以道与器可以拆开为前提，而这恰恰是王夫之所否认的。</p>
 
@@ -322,7 +495,7 @@
 
       <p>中国的新音乐正是沿着这条路转口而来的。清末的留日学生把学堂里的唱歌带回国内，是为学堂乐歌，其中流传最广的一首《送别》，曲调出自美国人奥德威的一支歌，先在日本被填上日文歌词，题作《旅愁》，李叔同留学归来之后再配以中文的词。一支美国的曲调，经日本人之手，成了中国人一百年来说起离别便会想起的声音，而唱它的人从来不觉得其中有什么是外来的。王夫之的话在这里得到了再具体不过的印证：先有了这样一种可以写在谱上、由风琴伴奏、在教室里齐唱的器，然后才有了这样一种离别的唱法，这种唱法在此前的中国并不存在，却没有人会说它不是中国的。</p>
 
-      <p>日本自己也曾想要掉头。1942 年，一批学者和作家在东京举行了题为「近代的超克」的座谈会，主张越过西方的现代另寻出路，这是战时日本版的另辟蹊径，三年之后以战败告终。战后重新为日本赢得尊重的，是 1951 年在威尼斯捧走金狮奖的黑泽明，是后来执掌维也纳国家歌剧院的小泽征尔，是用电影和交响乐这些公器讲述日本故事的人。常有人担心，器若是尽数换过，一个民族便无以自别于他人，这种担心仍旧是把道想成了一件可以脱离器而单独保存的东西。一个民族的不可替代之处在于它的经历与它要说的话，而这些只有借着当时最好的器才说得出来，至于说出来之后的那种声音算不算它自己的，《送别》已经回答过了。</p>
+      <p>日本自己也曾试图回头。1942 年，一批学者和作家在东京举行了题为「近代的超克」的座谈会，主张越过西方的现代另寻出路，这是战时日本版的另辟蹊径，三年之后以战败告终。战后重新为日本赢得尊重的，是 1951 年在威尼斯捧走金狮奖的黑泽明，是后来执掌维也纳国家歌剧院的小泽征尔，是用电影和交响乐这些公器讲述日本故事的人。常有人担心，器若是尽数换过，一个民族便无以自别于他人，这种担心仍旧是把道想成了一件可以脱离器而单独保存的东西。一个民族的不可替代之处在于它的经历与它要说的话，而这些只有借着当时最好的器才说得出来，至于说出来之后的那种声音算不算它自己的，《送别》已经回答过了。</p>
     </div>
 
     <!-- ═══ §VIII 自己来拿 ═════════════════════════════════════════ -->
@@ -331,13 +504,34 @@
       <span data-lang-content="zh">自己来拿 · Take It Ourselves</span>
     </h2>
 
+    <div class="quote-head" data-lang-content="en">
+      So we must use our brains, cast our own eyes about, and <span class="volta">take it ourselves</span>!
+      <span class="src">Lu Xun, "Take-ism" (<em>Nalai zhuyi</em>, 1934), paraphrased <span class="ref-cite"><a href="#ref-luxun1934">[35]</a></span></span>
+    </div>
+
+    <div data-lang-content="en">
+      <p>Lu Xun's essay dates from 1934, and the sentence quoted above, often read as a slogan, carries its weight in two words, "ourselves" and "take." The essay opens with two earlier postures. The first is the closed door: one does not go out, and others are not allowed in. The second is what he calls the doctrine of sending out: once the door had been broken open by gunfire, antiquities were sent to Paris for exhibition, paintings old and new were carried through the countries of Europe and hung in one city after another, and a celebrated actor was to be sent to perform in the Soviet Union, all of it described as bringing glory to the nation. The third posture, which he advocates, is taking. Taking differs from being sent things in that the power of selection rests with the taker: what is sent must be accepted as it comes, whereas what is taken has passed the scrutiny of one's own mind and eye. More than ninety years later the practice he mocked has not disappeared. To send an inherited art abroad for display and to bring the display home as an honor remains the most common expression of cultural self-respect.</p>
+
+      <p>Taking is harder than sending because it requires a confidence that sending does not. When a nation exhibits what is its own, any reaction of the spectators can be attributed to their failure to understand; when it enters a field whose rules others have laid down and is ranked by the common standard, the result admits of no such explanation. In an essay of 1925 <span class="ref-cite"><a href="#ref-luxun1925">[36]</a></span> Lu Xun remarked on the boldness of the Han and the Tang, who made use of foreign things as freely as if commanding captives and without the least unease, whereas an age of decline grows morbidly sensitive to whatever comes from outside. The instruments now regarded as most representative of <em>minyue</em> illustrate the remark. The <em>pipa</em> came from Central Asia; the name of the <em>huqin</em> contains the character for the foreigners of the north and west; <em>suona</em> transliterates a Persian word; and the <em>yangqin</em> was originally written with the character for "foreign." All were once taken. To revere what earlier generations took as an inviolable tradition while refusing to go on taking in one's own generation is to keep the relics of an ancestral confidence and discard the confidence itself.</p>
+
+      <p>Lu Xun practiced what he advocated. "A Madman's Diary" of 1918 took even its title from Gogol, and the genre of the short story in which it is written was taken from Europe; modern Chinese literature nevertheless begins with it, and no one has concluded that what Lu Xun wrote about is not China. The pattern has recurred. Mo Yan wrote of rural Gaomi in Shandong in the form of the novel and received the Nobel Prize in Literature; Liu Cixin told a story that grows out of Chinese historical memory in the form of science fiction and received the Hugo Award; the achievements of Lang Lang and Yuja Wang at the piano were won in a comparison open to all their peers. These are the figures by whom the world now knows Chinese literature and music, and none of the achievements was obtained by setting up a separate standard used only at home.</p>
+
+      <p>The last objection is that if everyone uses the same instruments the world will be left with a single culture. The facts point the other way. The novel has not made García Márquez, Kawabata, and Mo Yan into one writer, and the orchestra has not reduced Tchaikovsky, Bartók, and Takemitsu to one sound. The same instrument in different hands tells different stories, so that cultural difference moves from the level of the instrument to the level of the story, which is where difference most deserves to be preserved. Local crafts that have not become common instruments should certainly be protected as heritage; to make them bear the self-respect of a nation is to entrust that burden to the wrong party. The two matters should be kept apart.</p>
+
+      <p>When Wang Guowei wrote in 1911 that "learning is neither new nor old, neither Chinese nor Western" <span class="ref-cite"><a href="#ref-wangguowei1911">[37]</a></span>, the examinations had been abolished only six years earlier, and the statement must have sounded close to presumption. A century later no one divides physics or mathematics into Chinese and Western, and the statement has become a commonplace; in music, painting, and the other arts, however, the conviction that instruments are either Chinese or Western remains deeply rooted. Instruments, like learning, differ in whether what is essential to them can be stated and not in where they come from. Which instrument a nation takes up should depend on which can tell its story most clearly and most durably, not on whose workshop first produced it. A nation that dares to take in this way may properly be called confident, because it trusts that its story will bear being told in terms that anyone can understand.</p>
+
+      <div class="thesis" data-lang-content="en">
+        <p>The aesthetic of the unsayable leaves what is essential to an art outside language, and the rationalist aesthetic requires that whatever can be said be said clearly. The four tests of author and text, written rules, cumulative craft, and autonomous listening determine on which side an art stands. Classical Chinese poetry met each of them more than a thousand years before they were formulated in Europe; literati painting declared its highest value unteachable; <em>minyue</em> took soundlessness for its summit; and the <em>ci</em> of the Song, whose words survive while its melodies are lost, records the outcome of both aesthetics on a single page. What is only intuited is not thereby without a future, since a folk tune that has been smelted becomes a work. From this it follows that what can be stated can be held in common, that a change of instruments brings a new Way into being, and that the confidence of a nation lies not in sending its inheritance abroad for display but in taking with its own hands. All of this converges on the auditorium of the Shaanbei Public School in Yan'an on the evening of April 13, 1939. On the stage stood some forty young singers; the bass instrument of the band had been made from a kerosene drum, the percussion included a washbasin, and someone shook a spoon in an enamel mug; and what they sang was a cantata in eight movements for chorus, soloists, and speaker. The instruments were improvised, but nothing in the form written in the score had been compromised.</p>
+      </div>
+    </div>
+
     <div class="quote-head" data-lang-content="zh">
       所以我们要运用脑髓，放出眼光，<span class="volta">自己来拿</span>！
       <span class="src">鲁迅，《拿来主义》（1934）<span class="ref-cite"><a href="#ref-luxun1934">[35]</a></span></span>
     </div>
 
     <div data-lang-content="zh">
-      <p>鲁迅这篇文章写于 1934 年，题引里的这句话常被人当作口号来读，分量却都在「自己」和「拿」两个词上。文章开头列出了此前的两种姿态。一种是闭关，自己不出去，也不许别人进来；另一种是他所说的「送去主义」，大门被枪炮打破之后，把古董送到巴黎去展览，把古画和新画捧到欧洲各国一路挂过去，又准备把名伶送到苏联去登台，并且把这一切说成是为国增光。他要提倡的第三种姿态是拿来，而拿来与别人送来的分别，在于挑选的权力握在谁的手里：送来的东西好坏由不得自己，拿来的东西却要经过自己的脑髓和眼光。九十多年过去，文章里嘲讽的那种做法并没有绝迹，把祖传的技艺送出国门去陈列一番，再把陈列本身当作荣耀带回来，依然是表达文化自尊最常见的方式。</p>
+      <p>鲁迅这篇文章写于 1934 年，题引里的这句话常被人当作口号来读，分量却都在「自己」和「拿」两个词上。文章开头列出了此前的两种姿态。一种是闭关，自己不出去，也不许别人进来；另一种是他所说的「送去主义」，大门被枪炮打破之后，把古董送到巴黎去展览，把古画和新画捧到欧洲各国一路挂过去，又准备把名伶送到苏联去登台，并且把这一切说成是为国增光。他要提倡的第三种姿态是拿来，而拿来与别人送来的分别，在于挑选的权力握在谁的手里：送来之物的好坏不由自己决定，拿来的东西却要经过自己的脑髓和眼光。九十多年过去，文章里嘲讽的那种做法并没有绝迹，把祖传的技艺送出国门去陈列一番，再把陈列本身当作荣耀带回来，依然是表达文化自尊最常见的方式。</p>
 
       <p>拿来比送去难，难在它需要一种送去所不需要的自信。把自家的东西摆出去给人看，无论看的人作何反应，都可以解释为对方不懂；到别人立了规矩的场地上去，按照同一套标准分个高下，结果却是无从解释的。鲁迅在早些年的一篇文章里谈过汉唐人的气魄<span class="ref-cite"><a href="#ref-luxun1925">[36]</a></span>，说那时的人取用外来的事物如同驱使俘虏，自由自在，毫不介怀，而越是衰弊的时代，对外来的东西越是神经过敏。今天被视为民乐代表的几件乐器恰好可以作这番话的注脚，琵琶来自西域，胡琴的名字里带着一个「胡」字，唢呐是波斯语的音译，扬琴原先写作「洋琴」，它们全是当年拿来的成果。把前人拿来的东西奉为不可触碰的传统，同时拒绝在自己这一代继续拿来，守住的是先人自信的遗物，丢掉的正是那份自信本身。</p>
 
@@ -345,7 +539,7 @@
 
       <p>对这一切最后的反驳，是说人人都用同样的器，世界便只剩下一种文化。事实恰好相反。长篇小说并没有把马尔克斯、川端康成和莫言写成同一个人，管弦乐队也没有把柴可夫斯基、巴托克和武满彻变成同一种声音，同一件器到了不同的人手里，讲出来的是不同的故事，文化的差异于是从器的层面移到了故事的层面，而后者才是差异真正值得保存的地方。至于那些未曾进入公器的地方技艺，把它们当作遗产妥为保护是应当的，要它们来承担一个民族的自尊则是所托非人，这两件事不可混为一谈。</p>
 
-      <p>王国维在 1911 年说，「学无新旧也，无中西也」<span class="ref-cite"><a href="#ref-wangguowei1911">[37]</a></span>，其时距科举废除不过六年，这句话听上去近乎狂言。一百多年之后，没有人再把物理学和数学分成中国的与西方的，这句话已经成了常识，而在音乐、绘画和其他艺术的领域里，器分中西的想法却依旧根深蒂固。器同学问一样，只有说得清与说不清的分别，没有出身上的分别，一个民族拿起哪一件器，取决于哪一件器最能把它的故事讲得清楚、讲得久远，而不取决于这件器最初出自谁家的作坊。敢于这样去拿的民族才谈得上自信，因为它相信自己的故事经得起用任何人都听得懂的方式讲出来。</p>
+      <p>王国维在 1911 年说，「学无新旧也，无中西也」<span class="ref-cite"><a href="#ref-wangguowei1911">[37]</a></span>，其时距科举废除不过六年，这句话听上去近乎狂言。一百多年之后，没有人再把物理学和数学分成中国的与西方的，这句话已经成了常识，而在音乐、绘画和其他艺术的领域里，器分中西的想法却依旧根深蒂固。器同学问一样，只有可否言传的分别，没有出身上的分别，一个民族拿起哪一件器，取决于哪一件器最能把它的故事讲得清楚、讲得久远，而不取决于这件器最初出自谁家的作坊。敢于这样去拿的民族才谈得上自信，因为它相信自己的故事经得起用任何人都听得懂的方式讲出来。</p>
 
       <div class="thesis" data-lang-content="zh">
         <p>「只可意会」是一种把要害之处留在言语之外的审美，理性主义的审美则要求把能说的都说清楚；衡量一门艺术站在哪一边的，是作者与定本、成文的法度、可以累积的技艺和自律的聆听这四项检验；中国的古典诗词早在欧洲人写下这些要求之前一千多年便逐项做到了，文人画却把自己最高的价值宣布为不可学，民乐则把无声悬为至境，宋词的文字传世而曲调散失，把两种审美各自的结局写在了同一页纸上；只可意会的东西并非没有出路，民间的曲调经过陶冶便成为作品。由此推出去的道理是，可以言传的便可以共有，器一旦更换，道也随之而生，一个民族的自信因此不在于把祖传的东西送出去陈列，而在于自己动手去拿。这几层意思，最后都落在 1939 年 4 月 13 日晚上延安陕北公学的礼堂里：台上是四十多个年轻人，乐队里的低音乐器是用煤油桶改的，打击乐器里有一只脸盆，还有人把勺子放在搪瓷缸里摇出声响，而他们唱出来的，是一部由合唱、独唱和朗诵组成的八个乐章的大合唱，乐器是凑出来的，写在谱上的形式却一点也没有将就。</p>
@@ -459,16 +653,13 @@
     try { localStorage.setItem('yifanova-lang', lang); } catch (e) { /* ignore */ }
   }
 
-  // The English text is not written yet, so a saved language preference is
-  // not restored here. Re-enable this block once the English is in place.
-  /*
+  // Restore language preference if previously set
   try {
     var saved = localStorage.getItem('yifanova-lang');
     if (saved === 'en' || saved === 'zh') {
       setLang(saved);
     }
-  } catch (e) { }
-  */
+  } catch (e) { /* ignore */ }
 
   buttons.forEach(function(b) {
     b.addEventListener('click', function() {

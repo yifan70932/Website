@@ -1217,3 +1217,17 @@ html { scroll-behavior: smooth; }
   display: block;
   margin-top: 0.55rem;
 }
+
+/* ─── English rendering beneath a German original (EN page). ─────── */
+.mortality-page .quote-head .tr-en {
+  display: block;
+  font-style: normal;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--an-rule, rgba(10, 61, 98, 0.12));
+}
+.mortality-page .epigraph .tr-en {
+  display: block;
+  font-style: normal;
+  margin-top: 0.55rem;
+}
