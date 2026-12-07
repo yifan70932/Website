@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>只可言传 — yifanova.com</title>
+  <meta name="description" content="Personal wiki on the rationalist aesthetic — strung through Wittgenstein, Max Weber, Hanslick, Du Fu, Guo Ruoxu, the Yueji, Huang Tingjian, Wang Fuzhi, and Lu Xun, from what can be said and taught in an art to what a people may take up as its own. Bilingual EN / 中文.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&family=JetBrains+Mono:wght@400&display=swap">
+
+  <link rel="stylesheet" href="zhi-ke-yan-chuan.css">
+</head>
+
+<!-- The English text is not written yet: the page opens in 中文 and the
+     language toggle is hidden. To restore it, remove the `hidden` attribute
+     on .lang-toggle and re-enable the localStorage block in the script. -->
+<body class="mortality-page" data-lang="zh">
+
+<!-- ─── Topbar ─────────────────────────────────────────────────── -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark">Yifanova Personal Wiki</span>
+      <span class="brand-sep">|</span>
+      <span class="brand-page">
+        <span data-lang-content="en">In So Many Words</span>
+        <span data-lang-content="zh">只可言传</span>
+      </span>
+    </div>
+    <div class="lang-toggle" role="tablist" aria-label="Language" hidden>
+      <button type="button" data-lang-set="en">EN</button>
+      <button type="button" data-lang-set="zh" class="active">中文</button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── Layout: TOC sidebar + main column ──────────────────────── -->
+<div class="layout">
+
+  <!-- ───── Table of contents ──────────────────────────────────── -->
+  <nav class="toc" aria-label="Table of contents">
+    <button class="toc-mobile-toggle" type="button" aria-expanded="false">
+      <span data-lang-content="en">Contents</span>
+      <span data-lang-content="zh">目录</span>
+    </button>
+    <p class="toc-title">
+      <span data-lang-content="en">Contents</span>
+      <span data-lang-content="zh">目录</span>
+    </p>
+    <div class="toc-list-wrapper">
+      <ol>
+        <li><a href="#sec-formen">
+          <span data-lang-content="en">I · Tonally Moving Forms</span>
+          <span data-lang-content="zh">I · 乐音运动的形式</span>
+        </a></li>
+        <li><a href="#sec-shilu">
+          <span data-lang-content="en">II · Growing Finer in the Laws of Verse</span>
+          <span data-lang-content="zh">II · 晚节渐于诗律细</span>
+        </a></li>
+        <li><a href="#sec-qiyun">
+          <span data-lang-content="en">III · Beyond Teaching</span>
+          <span data-lang-content="zh">III · 气韵非师</span>
+        </a></li>
+        <li><a href="#sec-wuxian">
+          <span data-lang-content="en">IV · Why Trouble the Strings</span>
+          <span data-lang-content="zh">IV · 何劳弦上声</span>
+        </a></li>
+        <li><a href="#sec-diantie">
+          <span data-lang-content="en">V · Iron into Gold</span>
+          <span data-lang-content="zh">V · 点铁成金</span>
+        </a></li>
+        <li><a href="#sec-gemeingut">
+          <span data-lang-content="en">VI · Common Property</span>
+          <span data-lang-content="zh">VI · 公共的财产</span>
+        </a></li>
+        <li><a href="#sec-qidao">
+          <span data-lang-content="en">VII · No Instrument, No Way</span>
+          <span data-lang-content="zh">VII · 无其器则无其道</span>
+        </a></li>
+        <li><a href="#sec-nalai">
+          <span data-lang-content="en">VIII · Take It Ourselves</span>
+          <span data-lang-content="zh">VIII · 自己来拿</span>
+        </a></li>
+        <li><a href="#sec-references">
+          <span data-lang-content="en">References</span>
+          <span data-lang-content="zh">参考文献</span>
+        </a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ───── Main column ────────────────────────────────────────── -->
+  <main class="main">
+
+    <!-- ───── Article header ──────────────────────────────────── -->
+    <header class="article-header">
+      <h1>
+        <span data-lang-content="en">In So Many Words</span>
+        <span data-lang-content="zh">只可言传</span>
+      </h1>
+      <p class="subtitle">
+        <span data-lang-content="en">On the Rationalist Aesthetic</span>
+        <span data-lang-content="zh">论理性主义的审美</span>
+      </p>
+
+      <blockquote class="epigraph">
+        <span data-lang-content="zh">
+          <span class="orig-de" lang="de">Was sich überhaupt sagen läßt, läßt sich klar sagen; und wovon man nicht reden kann, darüber muß man schweigen.</span>
+          <span class="tr-zh">凡是可以说的，都可以说清楚；而对于不能谈论的东西，就应当保持沉默。</span>
+          <span class="attribution">路德维希·维特根斯坦，《逻辑哲学论》序（1921）<span class="ref-cite"><a href="#ref-wittgenstein1921">[1]</a></span></span>
+        </span>
+      </blockquote>
+    </header>
+
+    <!-- ═══ Prologue (untitled) ════════════════════════════════════ -->
+
+    <div class="quote-head" data-lang-content="zh">
+      <span class="orig-de" lang="de">Das musikalische Gehör war bei anderen Völkern anscheinend eher feiner entwickelt als heute bei uns; jedenfalls nicht minder fein. Polyphonie verschiedener Art war weithin über die Erde verbreitet, Zusammenwirken einer Mehrheit von Instrumenten und auch das Diskantieren findet sich anderwärts. […] Aber rationale harmonische Musik: – sowohl Kontrapunktik wie Akkordharmonik, – […] unser Orchester mit seinem Streichquartett als Kern und der Organisation des Ensembles der Bläser, der Generalbaß, unsre Notenschrift (die erst das Komponieren und Üben moderner Tonwerke, also ihre ganze Dauerexistenz überhaupt, ermöglicht), unsre Sonaten, Symphonien, Opern, […] dies alles gab es nur im Okzident.</span>
+      <span class="tr-zh">别的民族的音乐听觉，看来比我们今天的发达得更为精细，至少绝不逊色。各种各样的复调曾广布于世界各地，多件乐器的合奏以及分声部的歌唱在别处也能见到。……然而理性的和声音乐，无论对位还是和弦和声，……我们的管弦乐队，连同它以弦乐四重奏为核心、对管乐合奏加以组织的编制，通奏低音，我们的记谱法（唯有它才使现代音乐作品的创作与排练、亦即其全部的持久存在成为可能），我们的奏鸣曲、交响曲和歌剧，……这一切唯独存在于西方。</span>
+      <span class="src">马克斯·韦伯，《宗教社会学论文集》前言（<em>Vorbemerkung</em>，1920）<span class="ref-cite"><a href="#ref-weber1920">[2]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>「只可意会，不可言传」大概是中国人谈论艺术时最爱用的一句话，说一幅画有气韵，说一支曲子有韵味，说一处园林有意境，到了紧要的地方，往往便以这八个字作结，仿佛一样东西越是说不出来，便越是高妙。这句话的源头在《庄子》<span class="ref-cite"><a href="#ref-zhuangzi">[15]</a></span>：做车轮的轮扁对齐桓公说，下斧的分寸得之于手而应于心，口里说不出来，自己的儿子也教不会，古人连同他们那些传不下来的本事早已一同死去，留在书上的不过是糟粕。这里要论的是与此相反的一种立场：一门艺术里可以意会的东西或许很多，然而在审美的判断当中能够算数的，只有可以言传的那一部分，因为唯有说得出来的东西才可以传授，可以争辩，可以一代一代地累积，而只可意会的东西既然无从检验，便谁也没有资格拿它去要求别人的赞同。</p>
+
+      <p>这种立场有一个现成的名字，叫作<span class="term">理性主义的审美</span>，它的成形可以相当确切地系于十八、十九世纪的欧洲。1722 年，拉莫（Jean-Philippe Rameau）出版《和声学》<span class="ref-cite"><a href="#ref-rameau1722">[4]</a></span>，书名本身便宣布要把和声还原为它的自然原理，音乐自此被当作一门可以推演的学问；1750 年，鲍姆嘉通（Alexander Baumgarten）以《美学》<span class="ref-cite"><a href="#ref-baumgarten1750">[5]</a></span>一书为这门学科命名，把感性的认识也纳入了理性考察的范围；1854 年，汉斯立克断言音乐的美只在乐音的形式之中<span class="ref-cite"><a href="#ref-hanslick1854">[6]</a></span>。同一时期，音乐学院、公共音乐会和乐谱出版业相继成形，一种艺术应当有成文的法度、应当可以在学校里教授、应当经得起公开的评论，渐渐成了不言而喻的事情。</p>
+
+      <p>对这一过程看得最为透彻的是马克斯·韦伯<span class="ref-cite"><a href="#ref-weber1920">[2]</a></span>。他晚年为《宗教社会学论文集》撰写前言，将音乐与科学、法律和官僚制并举，所追问的始终是同一件事，即何以某些文化现象走上了一条具有普遍意义与效力（<span class="lat" lang="de">von universeller Bedeutung und Gültigkeit</span>）的发展道路。耐人寻味的是，论及音乐的那一段文字是从让步写起的：他先承认别的民族的听觉或许更为敏锐，也承认多声部的歌唱与多件乐器的合奏并非欧洲所独有，而后才落下那个「然而」（<span class="lat" lang="de">Aber</span>），而「然而」之后所列举的和声法则、乐队编制、记谱方法以及奏鸣曲与交响曲这样的体裁，竟没有一样关乎听觉的天赋，它们无一例外都是可以落在纸面上、由一个人传授给另一个人的做法。</p>
+
+      <p>马克斯·韦伯将这一过程称作<span class="term">理性化</span>（<span class="lat" lang="de">Rationalisierung</span>）<span class="ref-cite"><a href="#ref-weber1921">[3]</a></span>，意指声音被逐步改造为可以书写、可以计算、可以推演的对象：记谱法使多声部的写作成为可能，多声部的写作催生了和声，和声要求律制的统一，统一的律制又反过来规定了乐器的形制与乐队的编制，而这根链条上的每一环，最终都凝结为可以脱离具体的人而被传授、检验和累积的知识。一门技艺一旦走到这一步，便既不必仰赖某位师傅的口传心授，也不必仰赖某一方水土的耳濡目染，任何地方的任何人只要肯付出相应的功夫都可以习得，习得之后的高下亦有公开的标准可供评判。轮扁教不会儿子的那一点分寸，在这里被一寸一寸地写进了教科书。</p>
+
+      <p>马克斯·韦伯把这一切归于西方，「唯独在西方」（<span class="lat" lang="de">nur im Okzident</span>）一语在他的前言里反复出现，这是他的论题最容易招致非议的地方，若把它当作关于一切艺术的论断，也确实站不住。理性主义的审美并非欧洲的特产：中国的古典诗词早在拉莫之前一千多年，便已是一门有作者、有文本、有成文的格律并且代代相承的艺术；而「只可意会」的审美也并非中国所独有，十七世纪的法国人谈论美的时候，同样喜欢说其中有一点「我说不上来的什么」（<span class="lat" lang="fr">je ne sais quoi</span>）。分界线因此并不在东方与西方之间，它从每一个文明的内部穿过，一边是肯把要害之处说清楚的艺术，另一边是把要害之处留给意会的艺术。在中国，站在后一边的是文人画与民乐。</p>
+    </div>
+
+    <!-- ═══ §I 乐音运动的形式 · Tönend bewegte Formen ═════════════ -->
+    <h2 id="sec-formen"><span class="sec-num">I ·</span>
+      <span data-lang-content="en">Tonally Moving Forms · Tönend bewegte Formen</span>
+      <span data-lang-content="zh">乐音运动的形式 · Tönend bewegte Formen</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      <span class="orig-de" lang="de">Tönend bewegte Formen sind einzig und allein Inhalt und Gegenstand der Musik.</span>
+      <span class="tr-zh">乐音的运动形式，是音乐唯一的内容与对象。</span>
+      <span class="src">爱德华·汉斯立克，《论音乐的美》（<em>Vom Musikalisch-Schönen</em>，1854）<span class="ref-cite"><a href="#ref-hanslick1854">[6]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>这句话的锋芒全在「<span class="lat" lang="de">einzig und allein</span>」两个词上，它所要排除的是 1854 年前后通行于德语世界的情感美学（<span class="lat" lang="de">Gefühlsästhetik</span>），亦即那种认定音乐的内容在于它所表现或唤起的情感的看法。汉斯立克并不否认音乐能够动人，他所否认的是那些被打动的情感可以充当音乐之所以为美的根据，在他看来，一个得到充分呈现的乐思本身便是目的（<span class="lat" lang="de">Selbstzweck</span>），无须再去充当表现情感与思想的手段。为了说明没有既定内容的形式何以仍然可以是美的，他借用了装饰艺术里的阿拉伯花纹（<span class="lat" lang="de">Arabeske</span>），并请读者设想这样一幅花纹不是静止地画在墙上，而是「<span class="lat" lang="de">in fortwährender Selbstbildung</span>」，在眼前不断地自行生成，粗细不同的线条彼此追逐、呼应、对称而又出人意料，音乐之美便是这样一种在时间里展开的形式之美。</p>
+
+      <p>后人将这一主张概括为音乐的自律，而自律并不是一句可以凭空宣布的口号。一种音乐若要以自身的形式为全部的内容，它首先得拥有足够复杂、足够稳定、经得起反复端详的形式，而一首四个声部的赋格或一个奏鸣曲式的乐章，其结构之所以能够被作者经营、被听者把握、被后人研习，正是因为声音早已被改造成了可以书写和推演的对象。就此而言，汉斯立克的美学与马克斯·韦伯的社会学所谈论的是同一件事情的两面，前者说明了这种音乐美在何处，后者说明了这种美是凭借什么才成为可能的。由此出发，理性主义的审美对一门艺术的要求，便可以分解为四项检验。</p>
+    </div>
+
+    <div class="criterion" data-lang-content="zh">
+      <span class="crit-label">作者与定本</span>
+      <p>一门艺术的作品是否出自可以指名的作者，是否有一个不随演奏者而更易的文本。唯其如此，才会有「贝多芬的第五交响曲」这样既不属于某一场演出、也不属于某一位演奏者的东西，诠释、比较与批评也才有了共同的对象，德语里所谓忠实于作品（<span class="lat" lang="de">Werktreue</span>），便是以这样一个文本的存在为前提的。</p>
+    </div>
+    <div class="criterion" data-lang-content="zh">
+      <span class="crit-label">成文的法度</span>
+      <p>技艺的规则是否已经形诸文字。和声学、对位法、曲式学与配器法一旦写成了书，规则便可以脱离师承而被教授和检验，也才谈得上被人有意识地突破，因为只有白纸黑字的规矩，才分得清什么是无心之失，什么是有意的创新。</p>
+    </div>
+    <div class="criterion" data-lang-content="zh">
+      <span class="crit-label">可累积的技艺</span>
+      <p>后来者能否站在前人的肩上。富克斯（Johann Joseph Fux）在 1725 年把帕莱斯特里那的对位整理成教程《艺术津梁》（<em>Gradus ad Parnassum</em>）<span class="ref-cite"><a href="#ref-fux1725">[7]</a></span>，海顿、莫扎特和贝多芬都是从这部书入门的，前代的技艺于是经由乐谱和教科书完整地交到后代手中，每一代人都得以从上一代人停下的地方起步。</p>
+    </div>
+    <div class="criterion" data-lang-content="zh">
+      <span class="crit-label">自律的聆听</span>
+      <p>这门艺术是否已经从仪式、劳作、宴饮和戏剧之中独立出来，成为专供聆听或阅读的对象。公共音乐会在十八世纪的欧洲渐成制度，到了十九世纪，听众买票入场、安坐静听已是通例，音乐至此才不必再向音乐以外的任何用途交代自己。</p>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>这四项检验合起来，问的其实只是一件事：一门艺术的要害之处，是不是说得出来、学得会、辩得明的。作者与定本使人知道所谈论的究竟是哪一样东西，成文的法度使技艺可以脱离师承而传授，技艺的累积使后人不必从头摸索，自律的聆听则使评判有了一个不受旁的用途干扰的对象。它们当中没有一项提到欧洲，所过问的是做法而非血统，一门艺术通过了它们，它的好处便可以为任何肯下功夫的人所领会；通不过它们，则无论它在本乡本土如何受人珍爱，它的好处也只能留在口传心授所及的范围之内，外人既无从习得，也无从评判。</p>
+
+      <p>最容易想到的反驳是，西方自己便有大量并不自律的音乐：歌剧离不开脚本，教堂音乐服务于礼拜，标题音乐从维瓦尔第的《四季》到理查·施特劳斯的交响诗，无不在描绘音乐以外的东西，而汉斯立克这本书，本身就是在「未来音乐」（<span class="lat" lang="de">Zukunftsmusik</span>）的鼓吹者声势最盛的时候写成的。然而四项检验所衡量的是一个传统的制度与主流，而非其中的每一件作品，况且这些看似他律的作品，在前三项上无一例外都是合格的。《四季》是四部结构严整的协奏曲，抽去所附的十四行诗依然成立；施特劳斯为《蒂尔·艾伦施皮格尔的恶作剧》所加的副题里写明了「<span class="lat" lang="de">in Rondeauform</span>」，亦即回旋曲式，可见即便是在描绘一个捣蛋鬼的时候，支撑全曲的仍然是一个不依赖于故事的形式。这四项检验也并不要等到十八世纪才有人做到，在拉莫写下《和声学》之前一千二百多年，已经有一门艺术在每一项上都交出了答卷。</p>
+    </div>
+
+    <!-- ═══ §II 晚节渐于诗律细 ═════════════════════════════════════ -->
+    <h2 id="sec-shilu"><span class="sec-num">II ·</span>
+      <span data-lang-content="en">Growing Finer in the Laws of Verse</span>
+      <span data-lang-content="zh">晚节渐于诗律细 · Growing Finer in the Laws of Verse</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      江浦雷声喧昨夜，春城雨色动微寒。<br>
+      黄鹂并坐交愁湿，白鹭群飞太剧干。<br>
+      <span class="volta">晚节渐于诗律细</span>，谁家数去酒杯宽。<br>
+      惟君最爱清狂客，百遍相看意未阑。
+      <span class="src">杜甫，《遣闷戏呈路十九曹长》<span class="ref-cite"><a href="#ref-dufu">[8]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>这首诗写于杜甫暮年寓居夔州之时，题目里的「遣闷」与「戏呈」说明它不过是写给朋友解闷的即兴之作，然而第五句的七个字，几乎每一个都值得停下来看。「诗律」二字先已承认作诗是有法度可循的事情，「细」字说明这法度有精粗之分，可以讲求，可以较量，「渐」字说明讲求的功夫是日积月累而成，而「晚节」二字则表明，说这话的是一位回望自己毕生写作的、有名有姓的作者。这一联自身便是工整的对仗，「诗律」对「酒杯」，「细」对「宽」，所说的道理当场由句子的形式作了演示。一个诗人到了生命的末段，引以自许的不是才情的充沛或阅历的深广，而是对于格律的拿捏愈见精微，这等于明白无误地宣布，诗在他那里首先是一门可以不断精进的技艺。还有一层意思不应放过：杜甫用的这个「律」字，与律吕之「律」本是同一个字，然而中国的乐律历来是由不操乐器的人推算出来、又同演奏不相往来的学问，诗律却自始至终掌握在写诗的人自己手里。</p>
+
+      <p>拿上一节的四项检验来衡量，古典诗词没有一项落空。它的每一首作品都系于一位可以指名的作者，历代为之编集、校勘、系年、作注，单是注杜诗的便号称千家，文本之固定与考订之精审，足以同任何一种经典相比。它的法度是写成文字的，南朝齐永明年间沈约等人倡言四声八病，声律之学由此发端，至初唐而律诗定型，平仄、对仗与押韵各有明文，陆法言的《切韵》以下又有历代韵书为之立下标准，这些规矩不但可以传授，而且在唐代和清代都曾是科举考试的内容。它的技艺是累积的，从《诗经》、楚辞、乐府、五言到近体，再到词与曲，每一种体式都从前一种里生长出来，杜甫自述「转益多师是汝师」，黄庭坚称道他「无一字无来处」<span class="ref-cite"><a href="#ref-huangtingjian">[9]</a></span>，后来者自觉地站在前人的肩上，本身就是这个传统对自己的理解。它又是自律的，一首诗写出来是供人阅读、吟味和品评的，刘勰的《文心雕龙》与钟嵘的《诗品》早在公元六世纪初便已是成体系的批评著作<span class="ref-cite"><a href="#ref-liuxie">[11]</a><a href="#ref-zhongrong">[12]</a></span>。</p>
+
+      <p>最能说明问题的是词。词在唐宋原是配乐歌唱的歌词，作者依着现成的曲调填入字句，所谓词牌，本来就是曲调的名字。一千年过去，这些作品的文字连同句读、平仄与用韵的格式完整地流传了下来，后人甚至据此编成了专门的词谱，曲调本身却几乎荡然无存，《水调歌头》与《念奴娇》如今只是两个无人能唱的名字。最重要的例外是姜夔的《白石道人歌曲》<span class="ref-cite"><a href="#ref-jiangkui">[10]</a></span>，其中十七首词的字旁注有宋代的俗字谱，而这些曲调之所以能够留存，恰恰因为姜夔本人既是词人又通音律，亲手把它们写在了自己的词集里。同一件作品，托付给文字的一半成了经典，托付给声音的一半散失殆尽，而声音当中得以幸存的那一点，也是靠着依附于文字才保全下来的。</p>
+
+      <p>造成这一分别的并不是什么民族的特性，而是才智的去向。写诗填词的与推算律吕的本是同一批读书人，他们把对于形式的全部讲求都倾注在了文字上面，音乐的实际操持则留给了不识字、也不被允许应举的乐工，于是在同一个文明之内，一门艺术走完了从作者、文本、法度到批评的整条道路，另一门艺术却始终停留在师徒相授的手艺阶段。理性主义的审美因此并不是欧洲人的专利，它在哪里出现，只取决于哪里的人肯把才智用在法度上面，而中国的读书人在诗上做到这一点，比欧洲人在音乐上做到要早得多。</p>
+
+      <p>古典诗词同时又是「意境」一说的老家。严羽讲妙悟，说好诗「言有尽而意无穷」<span class="ref-cite"><a href="#ref-yanyu">[13]</a></span>，王国维讲境界<span class="ref-cite"><a href="#ref-renjiancihua">[14]</a></span>，这些说法后来都被借去形容画和音乐，仿佛诗本身便是只可意会的典范。然而诗的意境是建立在可以言传的东西之上的。一首律诗哪一个字下得好，好在声律、对仗还是用典，历代的诗话可以一句一句地指给人看，意见不合的时候也可以拿出格律和前人的成例来争辩；读者各自领会到的那一层余味，是在这一切都交代清楚之后才生出来的，它是法度的馈赠，而不是法度的替代。把意境同法度拆开，单单留下前者，并且宣布它才是艺术的全部，是另外两门艺术里发生的事情。</p>
+    </div>
+
+    <!-- ═══ §III 气韵非师 ══════════════════════════════════════════ -->
+    <h2 id="sec-qiyun"><span class="sec-num">III ·</span>
+      <span data-lang-content="en">Beyond Teaching</span>
+      <span data-lang-content="zh">气韵非师 · Beyond Teaching</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      六法精论，万古不移。然而骨法用笔以下五者可学，如其气韵，必在生知，固不可以巧密得，复不可以岁月到，<span class="volta">默契神会，不知然而然也</span>。
+      <span class="src">郭若虚，《图画见闻志·论气韵非师》（11 世纪）<span class="ref-cite"><a href="#ref-guoruoxu">[17]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>谢赫在六世纪提出的六法<span class="ref-cite"><a href="#ref-xiehe">[16]</a></span>，是中国画论的总纲，居于首位的是气韵生动，其次才是用笔、象形、赋彩、位置与摹写。五百年后，郭若虚为这六条排出了一个影响深远的等级：后五项可以学，唯独气韵学不来，精巧细密的功夫够不着它，经年累月的磨炼也到不了它，它只能生而知之，靠的是默契神会，连画的人自己也不知其所以然。这等于把一门艺术的最高价值正式放到了传授与努力所及的范围之外。他在同一篇里还说，没有气韵的画纵然竭尽巧思，也不过是工匠的活计，「虽曰画而非画」，又引了轮扁不能把手艺传给儿子的故事来作证，《庄子》里那个关于车轮的寓言，至此成了绘画的最高准则。</p>
+
+      <p>气韵既然学不来，它从哪里来便成了问题，郭若虚的回答是从人品里来。他说古来的名迹多出于「轩冕才贤，岩穴上士」之手，也就是做官的贤者和隐居的高士，「人品既已高矣，气韵不得不高」。于是一幅画的高下最终要看画的人是谁，评画的标准从画面移到了画家的身份上。后来的文人画一路沿着这个方向走下去，苏轼说以形似论画是儿童的见识，倪瓒自称作画不过是逸笔草草、聊以自娱，董其昌索性把画家分成南北二宗，文人一派是可以顿悟的正宗，画工一派则是「非吾曹当学」的苦功夫。品评的语言也与此相称，画分神、妙、能、逸诸品，哪一幅入哪一品，凭的是鉴赏者的一句断语，旁人若是不服，得到的回答多半是你还没有看懂。</p>
+
+      <p>同一个时期的欧洲走的是另一条路。1435 年，阿尔贝蒂（Leon Battista Alberti）在《论绘画》<span class="ref-cite"><a href="#ref-alberti1435">[18]</a></span>里把透视写成了几何学，画面上的远近从此可以用尺规来作图和检验；其后的画家研究解剖、光影和色彩，一个学徒该学什么，学到什么程度算是合格，都有章可循，达·芬奇甚至径直把绘画称作一门科学。这并不是说欧洲的绘画里没有无法言传的东西，一位大师与一位合格的画师之间的距离，同样不是哪一本教科书能够填平的。分别在于，那里能够说清楚的部分都被说清楚了，说不清的那一点天分是加在一个公开的基础之上的；而在气韵之说里，说不清的东西被放在了最上面，能够说清楚的五项反倒成了不足为贵的匠人之事。</p>
+
+      <p>为文人画辩护的人常说，不求形似恰恰是它的高明之处，欧洲人要到二十世纪才懂得摆脱对物象的摹仿，中国的画家早在宋元就已经走到了那里。这个说法把两件事混在了一起。康定斯基走向抽象的时候，先写了《论艺术中的精神》（<span class="lat" lang="de">Über das Geistige in der Kunst</span>），后来又写了《点、线、面》（<span class="lat" lang="de">Punkt und Linie zu Fläche</span>）<span class="ref-cite"><a href="#ref-kandinsky">[19]</a></span>，把他所用的每一种元素、每一种元素何以产生某一种效果，逐条写给人看；他的画可以不像任何东西，他的道理却是摆在纸面上任人检验的。文人画的不求形似则以气韵为归宿，而气韵按照它自己的说法是不可学也不可说的。两者的分别从来不在于像与不像，而在于说得清与说不清。这同一种审美到了音乐里，样子还要更彻底一些。</p>
+    </div>
+
+    <!-- ═══ §IV 何劳弦上声 ═════════════════════════════════════════ -->
+    <h2 id="sec-wuxian"><span class="sec-num">IV ·</span>
+      <span data-lang-content="en">Why Trouble the Strings</span>
+      <span data-lang-content="zh">何劳弦上声 · Why Trouble the Strings</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      性不解音，而畜素琴一张，弦徽不具，每朋酒之会，则抚而和之，曰：「但识琴中趣，<span class="volta">何劳弦上声</span>！」
+      <span class="src">《晋书·隐逸传》记陶潜 <span class="ref-cite"><a href="#ref-wuxianqin">[24]</a></span></span>
+    </div>
+    <div class="quote-head quote-head--second" data-lang-content="zh">
+      凡音者，生人心者也。情动于中，故形于声；声成文，谓之音。是故治世之音安以乐，其政和；乱世之音怨以怒，其政乖；亡国之音哀以思，其民困。<span class="volta">声音之道，与政通矣</span>。
+      <span class="src">《礼记·乐记》<span class="ref-cite"><a href="#ref-yueji">[20]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>陶渊明有一张没有弦的琴，这件事最早见于沈约的《宋书》，到了唐人修《晋书》的时候，又添上了题引里的这两句话。后世的文人极爱这个故事，把它当作知音的极致：真正懂得琴的人领会的是琴中之趣，弦上发出来的声音反倒成了可有可无的东西。它与《老子》的「大音希声」一脉相承，也同上一节的气韵之说如出一辙，绘画的要害不在画面，音乐的要害也不在声音。民乐里人们最看重的韵味，说的正是这样一种东西：一个音怎样揉、怎样滑、怎样收，其中的妙处据说只有亲手弹过、又得了师傅真传的人才能体会，写不进谱里，也讲不成道理。一种把无声悬为最高境界的音乐审美，自然不会在声音的组织上多费心思。</p>
+
+      <p>儒家的经典从另一个方向得出了同样的结果。《乐记》是中国古代论乐文字当中地位最高的一篇，而它对声音的全部兴趣，都落在声音以外的地方。「声成文，谓之音」一句，本已触及声音如何组织成形的问题，文章却并不在此停留，紧接着的「是故」二字便把话头引向了治乱兴亡，安以乐者其政和，怨以怒者其政乖，哀以思者其民困。同一篇里，五声被逐一派给了君、臣、民、事、物，宫音乱则其君骄，商音乱则其官坏，一个音阶于是成了一幅朝廷的示意图；而聆听的最高境界，按照它的说法是「审乐以知政」，听者的耳朵须穿过音乐去辨认政治。汉斯立克所要驱逐出去的东西，在这里恰恰是音乐的全部内容，马克斯·韦伯所描述的那根链条一环一环地通向声音的内部，《乐记》的这根链条却由声而音、由音而乐、由乐而政，一环一环地通向了声音的外面。</p>
+
+      <p>律学的情形与此相仿。历代正史往往将音律与历法合为一志，自《汉书》以下称作《律历志》<span class="ref-cite"><a href="#ref-hanshu">[21]</a></span>，黄钟律管的长度被奉为度量衡的本源，律管之中还要填上葭莩的灰，据说节气一到，相应律管里的灰便会自行飞动，这门学问与其说是音乐的理论，不如说是王朝用以校准时间和尺度的制度。它所达到的数学高度毋庸置疑，朱载堉在万历年间算出了十二平均律，称之为「新法密率」，并于 1606 年将《乐律全书》进呈朝廷<span class="ref-cite"><a href="#ref-zhuzaiyu">[22]</a></span>，可是这一成果此后既没有改变任何一件乐器的制作，也没有改变任何一支乐队的调音，同样的数学结果在欧洲则逐渐被装进了键盘乐器，成为整个调性体系的基础。其间的缘故并不难寻，推算律吕的是读书人，操持乐器的多是被划入贱籍的乐户，两种人之间隔着的不只是文字，而是整个社会的等级，学问既然不必向演奏负责，演奏也就无从得益于学问。</p>
+
+      <p>记谱的情形亦复如是。工尺谱所记的只是旋律的骨干，节拍仅以板眼略加标示，实际演奏时的加花润腔全凭师承；古琴的减字谱记下了弦序、徽位与指法，却不记节奏，一份古谱要重新成为可以弹奏的音乐，须经琴人「打谱」，而不同琴人打出来的往往是面目迥异的曲子。这样的谱是写给已经学会的人作备忘之用的，它无法把几个声部上下对齐地写在同一页上，也就无法让人在纸面上经营声部之间的关系，换言之，它能够记录音乐，却不能够用来构思音乐。更耐人寻味的是今天民乐演奏者手中最常见的简谱，这种以数字记音的办法出自十八世纪的卢梭，在十九世纪的法国经人改良成形，二十世纪初才随着学堂乐歌经由日本传入中国，连民乐如今赖以传习的记谱法，也是从别处拿来的。</p>
+
+      <p>于是那四项检验，在这里没有一项能够通过，而民乐在音乐形态上的种种特征，正可以看作这四项缺失的直接后果。没有总谱，便没有彼此独立的声部，合奏只能是众人各自加花地奏同一条旋律；没有统一的律制，转调便成了更换乐器或挪动琴码的体力活，无法充当结构的手段；没有成文的曲式之学，乐曲的展开便只能依靠曲牌的连缀、板式的更替和速度的递增；没有署名的作者与固定的文本，同一支曲子便随着流派与地域不断变形，前代的音乐也就难以完整地传到后代，唐代的燕乐今天要到日本的雅乐里去寻找遗存。至于聆听，这种音乐或是祭祀与朝会的仪节，或是宴饮的陪衬，或是戏曲的伴奏，或是婚丧的吹打，即便是地位最高的古琴，汉代人对它的解释也是「琴者，禁也」<span class="ref-cite"><a href="#ref-baihutong">[23]</a></span>，弹琴是为了约束性情，它从来不是一门专供聆听的艺术。</p>
+
+      <p>对这一判断最有分量的印证来自民乐自身的历史。自 1920 年代刘天华等人倡言「国乐改进」以来，尤其是 1950 年代以后，民乐所做的事情几乎可以概括为向理性主义的那一套办法逐项借贷：律制改从十二平均律，丝弦换成钢弦，笙与唢呐加上了按键，古筝从十六弦增至二十一弦，旋律配上了和声，乐器按照交响乐队的声部组成了乐团，而低音声部至今仍多由大提琴和低音提琴担任。常有人以这些改革为据，说民乐同样可以现代化，可是每一项改革所补上的恰恰是四项检验中的一项，改革的清单读起来便是一份缺项的清单，一个传统最为严厉的批评者，原来正是它自己的改革者。意会的传统并非一无所有，它留下了数不清的曲调，问题只在于这些曲调的出路。</p>
+    </div>
+
+    <!-- ═══ §V 点铁成金 ════════════════════════════════════════════ -->
+    <h2 id="sec-diantie"><span class="sec-num">V ·</span>
+      <span data-lang-content="en">Iron into Gold</span>
+      <span data-lang-content="zh">点铁成金 · Iron into Gold</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      老杜作诗，退之作文，无一字无来处；盖后人读书少，故谓韩杜自作此语耳。古之能为文章者，真能陶冶万物，虽取古人之陈言入于翰墨，如灵丹一粒，<span class="volta">点铁成金</span>也。
+      <span class="src">黄庭坚，《答洪驹父书》<span class="ref-cite"><a href="#ref-huangtingjian">[9]</a></span></span>
+    </div>
+    <div class="quote-head quote-head--second" data-lang-content="zh">
+      整个俄罗斯交响乐派都包含在《卡玛林斯卡亚》之中，如同整棵橡树包含在一粒橡实里。
+      <span class="src">柴可夫斯基，日记（1888），意译 <span class="ref-cite"><a href="#ref-tchaikovsky1888">[26]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>黄庭坚这番话本是教人作诗的，后世不止一次有人指它为剽窃张目，金人王若虚便说这不过是「剽窃之黠者」。然而他所看重的显然不是那些取来的陈言，而是「陶冶」二字。陈言是人人都可以拿到的东西，正因为人人都可以拿到，它才不值什么，把它投进炉中炼成另一样东西的功夫，才是区分作者与抄手的所在。铁与金在这里的分别并不在于出身的贵贱，而在于是否经过了那一粒「灵丹」，换言之，素材的价值是由处理素材的技艺赋予的。把这层意思从文章移到音乐上来，流传于乡野之间的曲调便是音乐里的陈言，它们世代相传而无人署名，好听与否是一回事，能否成为作品则是另一回事。</p>
+
+      <p>在欧洲，这件事有一个可以确指的起点。1848 年，格林卡取了两支俄罗斯的民间曲调，一支婚礼歌，一支舞曲，写成管弦乐曲《卡玛林斯卡亚》<span class="ref-cite"><a href="#ref-glinka1848">[25]</a></span>，曲调本身一再重复，变化的是它周围的和声、对位与配器。四十年后，柴可夫斯基在日记里写下了题引中的那句话。这两支曲调在俄国的乡间早已不知唱了多少代，却从未因此而有过什么「俄罗斯音乐」，直到有人把它们写进了总谱。此后德沃夏克之于波希米亚的舞曲，巴托克之于匈牙利和罗马尼亚的农民歌曲，走的是同一条路，而巴托克带着留声机下乡、再把录下的歌声一首一首记成五线谱的做法尤其意味深长，因为一支口耳相传的曲调从被写定的那一刻起，便已经从意会的领地进入了言传的领地。</p>
+
+      <p>中国的情形并无不同。冼星海在巴黎学成归国，1939 年在延安写出《黄河大合唱》<span class="ref-cite"><a href="#ref-xian1939">[27]</a></span>，船夫号子的呼喊与北方民歌的音调，被安放进由合唱、独唱、朗诵和乐队组成的多乐章结构之中；1959 年的小提琴协奏曲《梁祝》<span class="ref-cite"><a href="#ref-liangzhu1959">[28]</a></span>取材于越剧的唱腔，支撑全曲的却是奏鸣曲式；1964 年的《红色娘子军》把海南的民歌写进了芭蕾舞剧的音乐。这几部作品里让人一听便知是中国的东西，是那些曲调，而使这些曲调得以被全世界的乐团演奏、被全世界的听众听懂的东西，则是它们所进入的形式。今天说到中国音乐可以拿出来与人相见的作品，人们想到的正是这样一些经过了陶冶的金，而不是那些仍旧留在原处的铁。</p>
+
+      <p>民间的曲调若是留在原处，它的身份便是民俗，对于研究风土人情的学者自有其价值，却算不得一门艺术上的成就。况且即便只是把它原样保存下来，所倚仗的也仍是录音与记谱这些把声音固定下来的办法。《二泉映月》如今被当作民乐的代表，而这支曲子之所以存世，是因为 1950 年夏天有两位音乐学院的学者带着钢丝录音机找到了阿炳，录了音，又记了谱，其时距他去世不过数月。舞台上和唱片里被人称赏的所谓原生态，早已是经由录音、乐谱和音乐厅转手之后的东西，把它当作未经触碰的本来面目加以膜拜，其实是忘记了它是怎样来到面前的。</p>
+
+      <p>有人会觉得这样的安排主次颠倒，形式是别人的，自己只出了一点调料，听上去颇有几分把本民族的音乐降为原料产地的意思。这种担心看错了炼金的人是谁。点铁成金的是黄庭坚而不是那粒灵丹，写出《黄河大合唱》的是冼星海而不是巴黎音乐学院，铁是自家的，金也是自家的，唯有那一套陶冶的办法是天下通用的，而一种办法既然谁学会了便归谁使用，用它炼出来的东西自然属于动手的人。审美上的讨论到这里可以告一段落，由它却引出了一个审美以外的问题，那就是一个民族应当把自己的骄傲放在哪里。</p>
+    </div>
+
+    <!-- ═══ §VI 公共的财产 · Gemeingut ═════════════════════════════ -->
+    <h2 id="sec-gemeingut"><span class="sec-num">VI ·</span>
+      <span data-lang-content="en">Common Property · Gemeingut</span>
+      <span data-lang-content="zh">公共的财产 · Gemeingut</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      <span class="orig-de" lang="de">An die Stelle der alten lokalen und nationalen Selbstgenügsamkeit und Abgeschlossenheit tritt ein allseitiger Verkehr, eine allseitige Abhängigkeit der Nationen von einander. Und wie in der materiellen, so auch in der geistigen Produktion. Die geistigen Erzeugnisse der einzelnen Nationen werden Gemeingut. Die nationale Einseitigkeit und Beschränktheit wird mehr und mehr unmöglich, und aus den vielen nationalen und lokalen Literaturen bildet sich eine Weltliteratur.</span>
+      <span class="tr-zh">旧日那种地方的、民族的自足与隔绝，已经让位于各民族之间全面的往来与全面的依存。物质的生产如此，精神的生产亦复如此。各个民族的精神创造成为公共的财产。民族的片面与狭隘日益难以为继，一种世界的文学遂从众多民族的与地方的文学之中生长出来。</span>
+      <span class="src">马克思、恩格斯，《共产党宣言》（<em>Manifest der Kommunistischen Partei</em>，1848）<span class="ref-cite"><a href="#ref-marx1848">[29]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>可以言传的东西有一个不言而喻的性质，那就是可以为任何肯学的人所有。一种技艺既然已经写成了教科书，它便不再能被发明它的地方独占，这个道理，马克思与恩格斯在 1848 年谈论世界市场的时候顺带说到了文学上。他们并未断言各民族的文学行将消失，他们所指出的是，这些文学从此再也无法各自闭门充当自己的尺度，它们将汇成一种世界的文学（<span class="lat" lang="de">Weltliteratur</span>），因为一个民族的精神创造一经完成，便成为所有民族皆可取用的 <span class="lat" lang="de">Gemeingut</span>。这个德文词通常译作「公共的财产」，而汉语里其实另有一个更为古老也更为贴切的说法，那便是<span class="term">公器</span>。「器」之一字在这里至少叠合着三层含义：它是乐器之器，一把小提琴、一支小号乃至一整个乐队皆在其中；它是「天下公器」之器，所指的是那些不归一家一姓所有的东西；它又是晚清士人争论道器与体用时所说的器，所指的是与精神相对的技艺、制度和形式。三层含义落在同一个字上并非出于巧合，因为技艺与形式一旦成熟到任何人都可以习得的地步，便不再专属于发明它的那个地方。</p>
+
+      <p>由此可以回答一个同民族情感有关的问题。民族的自信须以本民族自己的东西为根基，这大概是今天最少遭到质疑的一种共识，而真正的分歧恰恰藏在「自己的东西」这几个字究竟何所指之中。通行的理解将它等同于祖辈传下来的形式，认定唯有以自家的乐器、画法和戏文讲出来的故事才配称自己的故事，民乐、国画与戏曲因此被奉为民族自尊心的寄托，以至于针对它们的任何批评，都很容易被听成对这个民族本身的不敬。然而真正属于一个民族而不可由他人代劳的，是它的故事，是它经历过什么、记住了什么、以什么为荣又以什么为耻，至于讲述这些故事所凭借的器，则大可不必出自自家的作坊。所谓民族自信，便是敢于拿起天下通用的器，把自己的故事讲到任何人都听得懂也不得不承认的地步；而将自尊寄托于一套仅供自己人使用、又说不清好在何处的形式之上，说到底不过是把出身错认作了归属。</p>
+
+      <p>今天通行于世界的那些艺术形式，大多是在工业革命之后才定型为如今的面貌的。摄影诞生于 1839 年，本身即是光学与化学的产物；足球、田径和网球的规则直到十九世纪下半叶才在英国被逐条写定，国际间的比赛是在那以后才成为可能的事情；交响乐的历史固然更为久远，然而今日的乐队同样是工业时代的造物，铜管乐器上的活塞出现于 1810 年代，长笛的新式按键与钢琴的铸铁骨架在随后的几十年间相继问世，公共音乐厅、音乐学院和乐谱出版业也都成形于这一百年之内。这些形式之间有一个不容忽视的共同点，即规则是公开的，训练的方法已经写进教材，评判的标准也摆在明处。工业革命把欧洲的力量带到了世界各地，这固然解释了它们何以得到传播，却解释不了它们何以能够在传播之后于异地生根，后者的原因在于它们早已被做成了任何人都可以进入的样子。</p>
+
+      <p>将出身认作归属的道理，只需反过来用上一次便难以成立。纸、印刷术、火药和指南针皆出自中国，中国人以四大发明为荣，所引以为荣的恰恰是它们走出了中国而成为全世界的东西；欧洲人以纸印书，从未有人说那是仰慕华风，阿拉伯数字经由印度与阿拉伯世界传入欧洲，也不曾有哪一位欧洲的数学家因此觉得矮人一头。一样东西为全人类所采用，原是它所能得到的最高的承认，而这条道理显然不能只在对自己有利的时候才算数。交响乐之于今日的中国人，与纸张之于古登堡并无二致，拿过来用并且用得好，它便是自己的。</p>
+
+      <p>常见的一种反驳认为，所谓普遍不过是强者的标准，用了别人的形式，便不得不接受别人的裁判。这些形式的确是随着炮舰与商船来到世界各地的，裁判席上最初坐着的也的确无一不是欧洲人，然而形式一旦公开，裁判席便再也守不住了。爵士乐出自美国南方的黑人社群，所用的是欧洲的乐器与和声，却把欧洲人关于节奏与即兴的成见整个改写了一遍；长篇小说到了加西亚·马尔克斯手中，欧洲的小说家反过来要向一个哥伦比亚人学习如何讲故事；小泽征尔出任过维也纳国家歌剧院的音乐总监，而在各大国际比赛的评委席上，东亚的面孔也早已不是稀客。唯有入场的人才谈得上修改规则，立于场外者既改变不了场内的规则，也拿不出一套足以令他人遵守的规则，他所守护的不过是一份无人与之比较、因而也无从证明的骄傲。至于一个民族能否只取别人的器而原封不动地守住自己的道，一百多年前有过一场漫长的争论。</p>
+    </div>
+
+    <!-- ═══ §VII 无其器则无其道 ════════════════════════════════════ -->
+    <h2 id="sec-qidao"><span class="sec-num">VII ·</span>
+      <span data-lang-content="en">No Instrument, No Way</span>
+      <span data-lang-content="zh">无其器则无其道 · No Instrument, No Way</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      <span class="volta">无其器则无其道</span>，人鲜能言之，而固其诚然者也。洪荒无揖让之道，唐、虞无吊伐之道，汉、唐无今日之道，则今日无他年之道多矣。
+      <span class="src">王夫之，《周易外传》<span class="ref-cite"><a href="#ref-wangfuzhi">[30]</a></span>；谭嗣同《报贝元徵》引 <span class="ref-cite"><a href="#ref-tansitong">[31]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>古人谈道与器，向来是道在上而器在下，《易传》说形而上者谓之道，形而下者谓之器，器不过是道的承载与应用。王夫之把这个次序颠倒了过来。在他看来，道并不悬在器物之上等着降临，有了某一种器，才有属于这种器的道，洪荒之世没有揖让的礼数，唐虞之时没有吊民伐罪的道理，汉唐也没有后世才有的种种规矩，依此类推，将来的许多道今天还不存在，因为承载它们的器今天还没有造出来。甲午战败之后，谭嗣同在写给友人贝元徵的长信里整段抄下了这番话，用意十分明白：倘若道是随着器而有的，那么器一旦更换，道便不可能原封不动，想要守住旧日的道而只换上新式的器，从道理上便讲不通。</p>
+
+      <p>他所针对的那种想法，在东亚有过两个著名的表述。1854 年，佐久间象山在狱中写下《省諐录》，主张「东洋道德，西洋艺术」<span class="ref-cite"><a href="#ref-sakuma1854">[33]</a></span>，这里的艺术指的是技术；1898 年，张之洞刊行《劝学篇》<span class="ref-cite"><a href="#ref-zhangzhidong1898">[32]</a></span>，把四书五经、中国史事、政书和地图归为旧学，把西政、西艺和西史归为新学，而后一言以蔽之，「旧学为体，新学为用」。两句话如出一辙，都相信一个民族可以把自己分成里外两层，里面一层是不可更易的根本，外面一层是可以随时添置的器具，换言之，都以道与器可以拆开为前提，而这恰恰是王夫之所否认的。</p>
+
+      <p>两国后来的分野，不在于是否讲这句话，而在于把什么留在了里面那一层。洋务运动三十年，添置的是军舰、枪炮和机器，读书人赖以进身的科举一直考到 1905 年，学问的体系与育人的办法纹丝未动；到了张之洞写《劝学篇》的时候，学校、财政与法律固然已经被他划进了可学之列，他仍旧申明伦纪、圣道与心术是不可变的。明治日本留给「和魂」的地盘则小得多，大体只剩下天皇与忠孝，宪法、法典、兵制和学制一概换成了西式，连音乐也在其列。1879 年，文部省设立音乐取调挂，次年请来美国人梅森，随后编成《小学唱歌集》<span class="ref-cite"><a href="#ref-shoka1881">[34]</a></span>，其中的曲调多取自欧美的歌谣而另填日文歌词，西洋的音阶从此进了每一所小学的教室。1894 年两国开战的时候，一方的孩子已经唱了十多年这样的歌。</p>
+
+      <p>中国的新音乐正是沿着这条路转口而来的。清末的留日学生把学堂里的唱歌带回国内，是为学堂乐歌，其中流传最广的一首《送别》，曲调出自美国人奥德威的一支歌，先在日本被填上日文歌词，题作《旅愁》，李叔同留学归来之后再配以中文的词。一支美国的曲调，经日本人之手，成了中国人一百年来说起离别便会想起的声音，而唱它的人从来不觉得其中有什么是外来的。王夫之的话在这里得到了再具体不过的印证：先有了这样一种可以写在谱上、由风琴伴奏、在教室里齐唱的器，然后才有了这样一种离别的唱法，这种唱法在此前的中国并不存在，却没有人会说它不是中国的。</p>
+
+      <p>日本自己也曾想要掉头。1942 年，一批学者和作家在东京举行了题为「近代的超克」的座谈会，主张越过西方的现代另寻出路，这是战时日本版的另辟蹊径，三年之后以战败告终。战后重新为日本赢得尊重的，是 1951 年在威尼斯捧走金狮奖的黑泽明，是后来执掌维也纳国家歌剧院的小泽征尔，是用电影和交响乐这些公器讲述日本故事的人。常有人担心，器若是尽数换过，一个民族便无以自别于他人，这种担心仍旧是把道想成了一件可以脱离器而单独保存的东西。一个民族的不可替代之处在于它的经历与它要说的话，而这些只有借着当时最好的器才说得出来，至于说出来之后的那种声音算不算它自己的，《送别》已经回答过了。</p>
+    </div>
+
+    <!-- ═══ §VIII 自己来拿 ═════════════════════════════════════════ -->
+    <h2 id="sec-nalai"><span class="sec-num">VIII ·</span>
+      <span data-lang-content="en">Take It Ourselves</span>
+      <span data-lang-content="zh">自己来拿 · Take It Ourselves</span>
+    </h2>
+
+    <div class="quote-head" data-lang-content="zh">
+      所以我们要运用脑髓，放出眼光，<span class="volta">自己来拿</span>！
+      <span class="src">鲁迅，《拿来主义》（1934）<span class="ref-cite"><a href="#ref-luxun1934">[35]</a></span></span>
+    </div>
+
+    <div data-lang-content="zh">
+      <p>鲁迅这篇文章写于 1934 年，题引里的这句话常被人当作口号来读，分量却都在「自己」和「拿」两个词上。文章开头列出了此前的两种姿态。一种是闭关，自己不出去，也不许别人进来；另一种是他所说的「送去主义」，大门被枪炮打破之后，把古董送到巴黎去展览，把古画和新画捧到欧洲各国一路挂过去，又准备把名伶送到苏联去登台，并且把这一切说成是为国增光。他要提倡的第三种姿态是拿来，而拿来与别人送来的分别，在于挑选的权力握在谁的手里：送来的东西好坏由不得自己，拿来的东西却要经过自己的脑髓和眼光。九十多年过去，文章里嘲讽的那种做法并没有绝迹，把祖传的技艺送出国门去陈列一番，再把陈列本身当作荣耀带回来，依然是表达文化自尊最常见的方式。</p>
+
+      <p>拿来比送去难，难在它需要一种送去所不需要的自信。把自家的东西摆出去给人看，无论看的人作何反应，都可以解释为对方不懂；到别人立了规矩的场地上去，按照同一套标准分个高下，结果却是无从解释的。鲁迅在早些年的一篇文章里谈过汉唐人的气魄<span class="ref-cite"><a href="#ref-luxun1925">[36]</a></span>，说那时的人取用外来的事物如同驱使俘虏，自由自在，毫不介怀，而越是衰弊的时代，对外来的东西越是神经过敏。今天被视为民乐代表的几件乐器恰好可以作这番话的注脚，琵琶来自西域，胡琴的名字里带着一个「胡」字，唢呐是波斯语的音译，扬琴原先写作「洋琴」，它们全是当年拿来的成果。把前人拿来的东西奉为不可触碰的传统，同时拒绝在自己这一代继续拿来，守住的是先人自信的遗物，丢掉的正是那份自信本身。</p>
+
+      <p>鲁迅自己便是这样做的。1918 年的《狂人日记》连题目都取自果戈理，所用的短篇小说这一体裁也是从欧洲拿来的，中国的现代文学却由此开端，没有人因此认为鲁迅写的不是中国。此后的情形一再重演：莫言用长篇小说写山东高密的乡土，拿到了诺贝尔文学奖；刘慈欣用科幻小说写一个从中国的历史记忆里生长出来的故事，拿到了雨果奖；郎朗和王羽佳在钢琴上的成就，是在全世界的同行都参加的比较当中取得的。今天的世界说起中国的文学和音乐，首先想到的就是这样一些名字，而这些成就没有一项是靠着另立一套只有自己人使用的标准得来的。</p>
+
+      <p>对这一切最后的反驳，是说人人都用同样的器，世界便只剩下一种文化。事实恰好相反。长篇小说并没有把马尔克斯、川端康成和莫言写成同一个人，管弦乐队也没有把柴可夫斯基、巴托克和武满彻变成同一种声音，同一件器到了不同的人手里，讲出来的是不同的故事，文化的差异于是从器的层面移到了故事的层面，而后者才是差异真正值得保存的地方。至于那些未曾进入公器的地方技艺，把它们当作遗产妥为保护是应当的，要它们来承担一个民族的自尊则是所托非人，这两件事不可混为一谈。</p>
+
+      <p>王国维在 1911 年说，「学无新旧也，无中西也」<span class="ref-cite"><a href="#ref-wangguowei1911">[37]</a></span>，其时距科举废除不过六年，这句话听上去近乎狂言。一百多年之后，没有人再把物理学和数学分成中国的与西方的，这句话已经成了常识，而在音乐、绘画和其他艺术的领域里，器分中西的想法却依旧根深蒂固。器同学问一样，只有说得清与说不清的分别，没有出身上的分别，一个民族拿起哪一件器，取决于哪一件器最能把它的故事讲得清楚、讲得久远，而不取决于这件器最初出自谁家的作坊。敢于这样去拿的民族才谈得上自信，因为它相信自己的故事经得起用任何人都听得懂的方式讲出来。</p>
+
+      <div class="thesis" data-lang-content="zh">
+        <p>「只可意会」是一种把要害之处留在言语之外的审美，理性主义的审美则要求把能说的都说清楚；衡量一门艺术站在哪一边的，是作者与定本、成文的法度、可以累积的技艺和自律的聆听这四项检验；中国的古典诗词早在欧洲人写下这些要求之前一千多年便逐项做到了，文人画却把自己最高的价值宣布为不可学，民乐则把无声悬为至境，宋词的文字传世而曲调散失，把两种审美各自的结局写在了同一页纸上；只可意会的东西并非没有出路，民间的曲调经过陶冶便成为作品。由此推出去的道理是，可以言传的便可以共有，器一旦更换，道也随之而生，一个民族的自信因此不在于把祖传的东西送出去陈列，而在于自己动手去拿。这几层意思，最后都落在 1939 年 4 月 13 日晚上延安陕北公学的礼堂里：台上是四十多个年轻人，乐队里的低音乐器是用煤油桶改的，打击乐器里有一只脸盆，还有人把勺子放在搪瓷缸里摇出声响，而他们唱出来的，是一部由合唱、独唱和朗诵组成的八个乐章的大合唱，乐器是凑出来的，写在谱上的形式却一点也没有将就。</p>
+      </div>
+    </div>
+
+    <!-- ═══ References ════════════════════════════════════════════ -->
+    <h2 id="sec-references"><span class="sec-num"></span>
+      <span data-lang-content="en">References</span>
+      <span data-lang-content="zh">参考文献 · References</span>
+    </h2>
+
+    <h3>
+      <span data-lang-content="en">The rationalist aesthetic</span>
+      <span data-lang-content="zh">理性主义的审美</span>
+    </h3>
+
+    <ol class="references">
+      <li id="ref-wittgenstein1921"><span class="ref-num">[1]</span> <span class="ref-author">Wittgenstein, Ludwig.</span> 1921. "Logisch-philosophische Abhandlung." <span class="ref-title">Annalen der Naturphilosophie</span> 14. [Vorwort: what can be said at all can be said clearly.]</li>
+      <li id="ref-weber1920"><span class="ref-num">[2]</span> <span class="ref-author">Weber, Max.</span> 1920. "Vorbemerkung." In <span class="ref-title">Gesammelte Aufsätze zur Religionssoziologie,</span> Bd. 1. Tübingen: J. C. B. Mohr (Paul Siebeck). [The passage on music; cultural phenomena "von universeller Bedeutung und Gültigkeit"; "nur im Okzident."]</li>
+      <li id="ref-weber1921"><span class="ref-num">[3]</span> <span class="ref-author">Weber, Max.</span> 1921. <span class="ref-title">Die rationalen und soziologischen Grundlagen der Musik.</span> München: Drei Masken Verlag. [The unfinished study of music; rationalization of notation, harmony, temperament, and instruments.]</li>
+      <li id="ref-rameau1722"><span class="ref-num">[4]</span> <span class="ref-author">Rameau, Jean-Philippe.</span> 1722. <span class="ref-title">Traité de l'harmonie réduite à ses principes naturels.</span> Paris: Ballard. [Harmony reduced to its natural principles; music treated as a science.]</li>
+      <li id="ref-baumgarten1750"><span class="ref-num">[5]</span> <span class="ref-author">Baumgarten, Alexander Gottlieb.</span> 1750. <span class="ref-title">Aesthetica.</span> Frankfurt an der Oder. [The naming of the discipline; the rationalist project of a science of sensible cognition.]</li>
+      <li id="ref-hanslick1854"><span class="ref-num">[6]</span> <span class="ref-author">Hanslick, Eduard.</span> 1854. <span class="ref-title">Vom Musikalisch-Schönen: Ein Beitrag zur Revision der Aesthetik der Tonkunst.</span> Leipzig: Rudolph Weigel. [First-edition wording of the "tönend bewegte Formen" sentence; the arabesque; against the Gefühlsästhetik.]</li>
+      <li id="ref-fux1725"><span class="ref-num">[7]</span> <span class="ref-author">Fux, Johann Joseph.</span> 1725. <span class="ref-title">Gradus ad Parnassum.</span> Vienna. [Palestrina's counterpoint set down as a course of study; the primer of Haydn, Mozart, and Beethoven.]</li>
+    </ol>
+
+    <h3>
+      <span data-lang-content="en">The laws of verse and the music of the ci</span>
+      <span data-lang-content="zh">诗律与词乐</span>
+    </h3>
+
+    <ol class="references">
+      <li id="ref-dufu"><span class="ref-num">[8]</span> <span class="ref-author">Du Fu 杜甫.</span> c. 767. <span class="ref-title">"Dispelling Gloom: Playfully Presented to Lu the Nineteenth, Officer of the Bureau (Qianmen xi cheng Lu shijiu caozhang 遣悶戲呈路十九曹長)";</span> also <span class="ref-title">"Six Quatrains Written in Jest (Xi wei liu jueju 戲爲六絕句)."</span> [晚節漸於詩律細; 轉益多師是汝師. Variants: 太/大劇乾, 惟君/惟吾.]</li>
+      <li id="ref-huangtingjian"><span class="ref-num">[9]</span> <span class="ref-author">Huang Tingjian 黃庭堅.</span> Late 11th c. <span class="ref-title">Letter in Reply to Hong Jufu (Da Hong Jufu shu 答洪駒父書).</span> [無一字無來處; 點鐵成金. Quoted here after Qian Zhongshu 錢鍾書, <span class="ref-title">Song shi xuanzhu 宋詩選注</span> (1958).]</li>
+      <li id="ref-jiangkui"><span class="ref-num">[10]</span> <span class="ref-author">Jiang Kui 姜夔.</span> c. 1202. <span class="ref-title">Songs of the Whitestone Daoist (Baishi daoren gequ 白石道人歌曲).</span> [Seventeen ci with notation written beside the words — nearly all that survives of the music of the Song lyric.]</li>
+      <li id="ref-liuxie"><span class="ref-num">[11]</span> <span class="ref-author">Liu Xie 劉勰.</span> c. 501. <span class="ref-title">The Literary Mind and the Carving of Dragons (Wenxin diaolong 文心雕龍).</span> [Systematic criticism in the early sixth century.]</li>
+      <li id="ref-zhongrong"><span class="ref-num">[12]</span> <span class="ref-author">Zhong Rong 鍾嶸.</span> Early 6th c. <span class="ref-title">Gradings of Poets (Shipin 詩品).</span></li>
+      <li id="ref-yanyu"><span class="ref-num">[13]</span> <span class="ref-author">Yan Yu 嚴羽.</span> 13th c. <span class="ref-title">Canglang's Remarks on Poetry (Canglang shihua 滄浪詩話).</span> [妙悟; 言有盡而意無窮.]</li>
+      <li id="ref-renjiancihua"><span class="ref-num">[14]</span> <span class="ref-author">Wang Guowei 王國維.</span> 1908–09. <span class="ref-title">Remarks on Lyrics in the Human World (Renjian cihua 人間詞話).</span> [境界.]</li>
+    </ol>
+
+    <h3>
+      <span data-lang-content="en">What cannot be said: painting and music</span>
+      <span data-lang-content="zh">只可意会：画与乐</span>
+    </h3>
+
+    <ol class="references">
+      <li id="ref-zhuangzi"><span class="ref-num">[15]</span> <span class="ref-author">Zhuang Zhou 莊周 (Zhuangzi).</span> <span class="ref-title">Zhuangzi 莊子,</span> "The Way of Heaven (Tiandao 天道)." [Wheelwright Bian, who cannot pass his craft to his son; what the meaning follows cannot be conveyed in words.]</li>
+      <li id="ref-xiehe"><span class="ref-num">[16]</span> <span class="ref-author">Xie He 謝赫.</span> 6th c. <span class="ref-title">Classified Record of Ancient Painters (Guhua pinlu 古畫品錄).</span> [The Six Laws, headed by 氣韻生動.]</li>
+      <li id="ref-guoruoxu"><span class="ref-num">[17]</span> <span class="ref-author">Guo Ruoxu 郭若虛.</span> c. 1080. <span class="ref-title">Experiences in Painting (Tuhua jianwen zhi 圖畫見聞志),</span> "That Spirit-Resonance Cannot Be Taught (Lun qiyun fei shi 論氣韻非師)." [如其氣韻，必在生知; 人品既已高矣，氣韻不得不高; 輪扁不能傳其子.]</li>
+      <li id="ref-alberti1435"><span class="ref-num">[18]</span> <span class="ref-author">Alberti, Leon Battista.</span> 1435. <span class="ref-title">De pictura.</span> [Perspective set down as geometry.]</li>
+      <li id="ref-kandinsky"><span class="ref-num">[19]</span> <span class="ref-author">Kandinsky, Wassily.</span> 1912. <span class="ref-title">Über das Geistige in der Kunst.</span> München: R. Piper; and 1926. <span class="ref-title">Punkt und Linie zu Fläche.</span> München: Albert Langen. [Abstraction that writes out its own elements and their effects.]</li>
+      <li id="ref-yueji"><span class="ref-num">[20]</span> <span class="ref-title">Record of Music (Yueji 樂記).</span> In the <span class="ref-title">Book of Rites (Liji 禮記).</span> [聲音之道，與政通矣; the five notes assigned to ruler, ministers, people, affairs, and things; 審樂以知政.]</li>
+      <li id="ref-hanshu"><span class="ref-num">[21]</span> <span class="ref-author">Ban Gu 班固.</span> 1st c. CE. <span class="ref-title">History of the Former Han (Hanshu 漢書),</span> "Treatise on Pitch-pipes and the Calendar (Lüli zhi 律曆志)." [Pitch and calendar in one treatise; the Huangzhong pipe as the source of measures.]</li>
+      <li id="ref-zhuzaiyu"><span class="ref-num">[22]</span> <span class="ref-author">Zhu Zaiyu 朱載堉.</span> 1606. <span class="ref-title">Complete Writings on Music and Pitch (Yuelü quanshu 樂律全書),</span> incl. <span class="ref-title">Lüxue xinshuo 律學新說</span> (pref. 1584) and <span class="ref-title">Lülü jingyi 律呂精義</span> (1595–96). [The "new method of exact ratios" 新法密率 — twelve-tone equal temperament, calculated and left unused.]</li>
+      <li id="ref-baihutong"><span class="ref-num">[23]</span> <span class="ref-author">Ban Gu 班固 et al.</span> 79 CE. <span class="ref-title">Baihu tong 白虎通.</span> [琴者，禁也.]</li>
+      <li id="ref-wuxianqin"><span class="ref-num">[24]</span> <span class="ref-author">Fang Xuanling 房玄齡 et al.</span> 648. <span class="ref-title">History of the Jin (Jinshu 晉書),</span> "Biographies of Recluses (Yinyi zhuan 隱逸傳)"; the stringless zither first appears in <span class="ref-author">Shen Yue 沈約,</span> <span class="ref-title">Songshu 宋書.</span> [但識琴中趣，何勞弦上聲.]</li>
+    </ol>
+
+    <h3>
+      <span data-lang-content="en">Material and form</span>
+      <span data-lang-content="zh">素材与形式</span>
+    </h3>
+
+    <ol class="references">
+      <li id="ref-glinka1848"><span class="ref-num">[25]</span> <span class="ref-author">Glinka, Mikhail.</span> 1848. <span class="ref-title">Kamarinskaya,</span> fantasy for orchestra on two Russian folk tunes.</li>
+      <li id="ref-tchaikovsky1888"><span class="ref-num">[26]</span> <span class="ref-author">Tchaikovsky, Pyotr Ilyich.</span> 1888. Diary. [The Russian symphonic school "is all in <em>Kamarinskaya</em>, just as the whole oak is in the acorn"; rendered here from the English.]</li>
+      <li id="ref-xian1939"><span class="ref-num">[27]</span> <span class="ref-author">Xian Xinghai 冼星海 (music) and Guang Weiran 光未然 (text).</span> 1939. <span class="ref-title">Yellow River Cantata (Huanghe dahechang 黃河大合唱).</span> [First performed at the Shaanbei Public School auditorium, Yan'an, 13 April 1939.]</li>
+      <li id="ref-liangzhu1959"><span class="ref-num">[28]</span> <span class="ref-author">He Zhanhao 何占豪 and Chen Gang 陳鋼.</span> 1959. <span class="ref-title">The Butterfly Lovers (Liang Shanbo yu Zhu Yingtai 梁山伯與祝英台),</span> violin concerto.</li>
+    </ol>
+
+    <h3>
+      <span data-lang-content="en">The common instruments</span>
+      <span data-lang-content="zh">公器、体用与拿来</span>
+    </h3>
+
+    <ol class="references">
+      <li id="ref-marx1848"><span class="ref-num">[29]</span> <span class="ref-author">Marx, Karl, und Friedrich Engels.</span> 1848. <span class="ref-title">Manifest der Kommunistischen Partei.</span> London. [The intellectual creations of single nations become "Gemeingut"; "Weltliteratur."]</li>
+      <li id="ref-wangfuzhi"><span class="ref-num">[30]</span> <span class="ref-author">Wang Fuzhi 王夫之.</span> 17th c. <span class="ref-title">Outer Commentary on the Book of Changes (Zhouyi waizhuan 周易外傳).</span> [無其器則無其道.]</li>
+      <li id="ref-tansitong"><span class="ref-num">[31]</span> <span class="ref-author">Tan Sitong 譚嗣同.</span> c. 1895. <span class="ref-title">Letter in Reply to Bei Yuanzheng (Bao Bei Yuanzheng 報貝元徵).</span> [Quotes Wang Fuzhi's passage in full in arguing for reform.]</li>
+      <li id="ref-zhangzhidong1898"><span class="ref-num">[32]</span> <span class="ref-author">Zhang Zhidong 張之洞.</span> 1898. <span class="ref-title">Exhortation to Learning (Quanxue pian 勸學篇).</span> [舊學爲體，新學爲用.]</li>
+      <li id="ref-sakuma1854"><span class="ref-num">[33]</span> <span class="ref-author">Sakuma Shōzan 佐久間象山.</span> 1854. <span class="ref-title">Reflections on My Errors (Seiken-roku 省諐録).</span> [東洋道徳、西洋芸術.]</li>
+      <li id="ref-shoka1881"><span class="ref-num">[34]</span> <span class="ref-author">Ongaku Torishirabe-gakari 音樂取調掛, ed.</span> 1881–84. <span class="ref-title">Songs for Primary Schools (Shōgaku shōkashū 小學唱歌集).</span> Tokyo: Monbushō. [Mostly European and American melodies with new Japanese words.]</li>
+      <li id="ref-luxun1934"><span class="ref-num">[35]</span> <span class="ref-author">Lu Xun 魯迅.</span> 1934. <span class="ref-title">"Take-ism" (Nalai zhuyi 拿來主義).</span> Collected in <span class="ref-title">Qiejieting zawen 且介亭雜文.</span> [Closed doors, sending out, and taking.]</li>
+      <li id="ref-luxun1925"><span class="ref-num">[36]</span> <span class="ref-author">Lu Xun 魯迅.</span> 1925. <span class="ref-title">"Thoughts on Looking at a Mirror" (Kan jing yougan 看鏡有感).</span> Collected in <span class="ref-title">Fen 墳.</span> [The confidence of the Han and Tang in making free use of foreign things.]</li>
+      <li id="ref-wangguowei1911"><span class="ref-num">[37]</span> <span class="ref-author">Wang Guowei 王國維.</span> 1911. <span class="ref-title">Preface to the Journal of National Learning (Guoxue congkan xu 國學叢刊序).</span> [學無新舊也，無中西也，無有用無用也.]</li>
+    </ol>
+
+  </main>
+</div>
+
+<!-- ─── Language toggle + mobile TOC script ────────────────────── -->
+<script>
+(function() {
+  'use strict';
+
+  var body = document.body;
+  var buttons = document.querySelectorAll('.lang-toggle button[data-lang-set]');
+
+  function setLang(lang) {
+    body.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh' : 'en');
+    buttons.forEach(function(b) {
+      if (b.getAttribute('data-lang-set') === lang) {
+        b.classList.add('active');
+      } else {
+        b.classList.remove('active');
+      }
+    });
+    try { localStorage.setItem('yifanova-lang', lang); } catch (e) { /* ignore */ }
+  }
+
+  // The English text is not written yet, so a saved language preference is
+  // not restored here. Re-enable this block once the English is in place.
+  /*
+  try {
+    var saved = localStorage.getItem('yifanova-lang');
+    if (saved === 'en' || saved === 'zh') {
+      setLang(saved);
+    }
+  } catch (e) { }
+  */
+
+  buttons.forEach(function(b) {
+    b.addEventListener('click', function() {
+      setLang(b.getAttribute('data-lang-set'));
+    });
+  });
+
+  // Mobile TOC toggle
+  var tocToggle = document.querySelector('.toc-mobile-toggle');
+  var tocListWrapper = document.querySelector('.toc-list-wrapper');
+  if (tocToggle && tocListWrapper) {
+    tocToggle.addEventListener('click', function() {
+      var expanded = tocToggle.getAttribute('aria-expanded') === 'true';
+      tocToggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      tocListWrapper.classList.toggle('is-open', !expanded);
+    });
+    document.querySelectorAll('.toc-list-wrapper a').forEach(function(a) {
+      a.addEventListener('click', function() {
+        if (window.innerWidth < 1100) {
+          tocToggle.setAttribute('aria-expanded', 'false');
+          tocListWrapper.classList.remove('is-open');
+        }
+      });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
